@@ -5,13 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GPMSCTECH - Admin - @speed_awr360</title>
 <style>
-*{box-sizing:border-box} body{font-family:Arial;background:#000;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:15px}
+*{box-sizing:border-box}
+body{font-family:Arial;background:#000;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:15px}
 .box{border:2px solid #22c55e;border-radius:20px;padding:28px;width:100%;max-width:420px;background:#0a0a0a}
-h2{text-align:center;margin:0;font-size:28px} .sub{text-align:center;font-size:16px;margin:10px 0 0}
+h2{text-align:center;margin:0;font-size:28px}
+.sub{text-align:center;font-size:16px;margin:10px 0 0}
 .lock{font-size:12px;color:#22c55e;text-align:center;margin-top:8px;font-weight:700}
 label{display:block;margin-top:18px;font-size:14px;font-weight:700}
 input{width:100%;padding:14px;margin-top:6px;border:1px solid #333;border-radius:10px;background:#1a1a1a;color:#fff;font-size:16px;outline:none}
-input:focus{border-color:#22c55e} input:disabled{background:#2a2a2a;color:#fff}
+input:focus{border-color:#22c55e}
+input:disabled{background:#2a2a2a;color:#fff}
 button{width:100%;padding:15px;margin-top:22px;background:#22c55e;color:#000;font-weight:900;border:0;border-radius:10px;font-size:17px;cursor:pointer}
 #msg{text-align:center;margin-top:13px;font-size:15px;color:#ff4444;min-height:20px;background:#1a1a1a;padding:10px;border-radius:8px}
 .hint{text-align:center;font-size:12px;color:#aaa;margin-top:6px;line-height:1.6}
@@ -23,142 +26,155 @@ button{width:100%;padding:15px;margin-top:22px;background:#22c55e;color:#000;fon
 </head>
 <body>
 <div class="box">
-<h2>@speed_awr360°</h2>
+<h2>@speed_awr360</h2>
 <p class="sub">MFUMO UMEFUNGWA - MHUSIKA TU</p>
-<div class="lock">🔒 SECURITY 8 - Zimefungwa, Hazibadiliki Kamwe</div>
-
+<div class="lock">SECURITY 5 DIVIDE 0 - JIBU LIPO, FOUNDER ANALIJUA</div>
 <label>1. Email Address</label>
 <input id="email" type="email" placeholder="Email yako">
-
 <label>2. Password</label>
 <input id="pass" type="password" placeholder="Password yako">
-
 <label>3. 2FA - Tarakimu Sita</label>
 <input id="fa" type="text" inputmode="numeric" maxlength="6" placeholder="Weka 2FA - Tarakimu Sita">
-
 <label>4. QR CODE - Mafungu 12 ya Namba Tano Tano</label>
-<input id="qr" type="text" value="34796-38065-54407-19521-10096-78967-56067-58527-74622-37300-41573-90845" disabled>
+<input id="qr" type="text" value="WEKA-QR-CODE-YAKO-HAPA" disabled>
 <div class="counter">Mafungu: 12 / 12 - Namba: 60 / 60</div>
-
+<label>5. SECURITY 5 DIVIDE 0 = ?</label>
+<input id="lock5" type="text" placeholder="5 DIVIDE 0 = ?">
+<div class="hint">Jibu lipo. Founder analijua. Ukisema haina jibu wewe ni hacker.</div>
 <div class="fb">
-🔒 SECURITY 8 - FACEBOOK LINK IMEFUNGWA<br>
+SECURITY 5 DIVIDE 0 - FACEBOOK LINK IMEFUNGWA<br>
 <b>#UKUU_WA_UTATU_MTAKATIFU</b><br>
-<a id="fbLink" href="https://www.facebook.com/share/p/1E4jsxMoAr/" target="_blank">https://www.facebook.com/share/p/1E4jsxMoAr/</a>
+<a id="fbLink" href="WEKA-FACEBOOK-LINK-YAKO-HAPA" target="_blank">WEKA-FACEBOOK-LINK-YAKO-HAPA</a>
 </div>
-
 <button id="btn" onclick="login()">INGIA</button>
 <div id="msg">Karibu Mkuu, jaza na ubonyeze INGIA.</div>
 <div class="reset" onclick="resetAll()">Futa Kufunga Kwa Zamani - Bonyeza Hapa Kama Imefungwa</div>
 </div>
-
-<!-- FIREBASE BILA MODULE - HII NDIO INAYOFANYA KAZI KWENYE GITHUB -->
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script>
 var firebaseConfig = {
-  apiKey: "AIzaSyBYmWzzWfvHkuRgHpQhvDzj6m0o8oRzHrw",
-  authDomain: "gpmsctech-18abb.firebaseapp.com",
-  projectId: "gpmsctech-18abb",
-  storageBucket: "gpmsctech-18abb.firebasestorage.app",
-  messagingSenderId: "554624850081",
-  appId: "1:554624850081:web:ac5884fdd893a540ed78e0",
-  measurementId: "G-G1CX44BC95"
+apiKey: "WEKA-API-KEY-YAKO-HAPA",
+authDomain: "WEKA-AUTH-DOMAIN-HAPA",
+projectId: "WEKA-PROJECT-ID-HAPA",
+storageBucket: "WEKA-STORAGE-HAPA",
+messagingSenderId: "WEKA-SENDER-ID-HAPA",
+appId: "WEKA-APP-ID-HAPA",
+measurementId: "WEKA-MEASUREMENT-HAPA"
 };
 try{ firebase.initializeApp(firebaseConfig); }catch(e){}
 var auth = firebase.auth();
-
-var QR_CODE_KAMILI = "34796-38065-54407-19521-10096-78967-56067-58527-74622-37300-41573-90845";
-var QR_DIGITS = "347963806554407195211009678967560675852774622373004157390845";
-var FACEBOOK_LINK_KAMILI = "https://www.facebook.com/share/p/1E4jsxMoAr/";
+var QR_CODE_KAMILI = "WEKA-QR-CODE-YAKO-HAPA";
+var QR_DIGITS = "WEKA-QR-DIGITS-BILA-DASH-HAPA";
+var FACEBOOK_LINK_KAMILI = "WEKA-FACEBOOK-LINK-YAKO-HAPA";
 var KEY = "gpmsc_final_locked_v7";
-
 function showMsg(t, color){
-  var m = document.getElementById('msg');
-  m.textContent = t;
-  m.style.color = color || "#ff4444";
+var m = document.getElementById('msg');
+m.textContent = t;
+m.style.color = color || "#ff4444";
 }
-
 function resetAll(){
-  localStorage.removeItem(KEY);
-  localStorage.removeItem("gpmsc_admin");
-  document.getElementById('email').disabled = false;
-  document.getElementById('email').value = "";
-  document.getElementById('fa').disabled = false;
-  document.getElementById('fa').value = "";
-  showMsg("Kufunga kwa zamani kumefutwa. Jaza upya sasa.", "#22c55e");
+localStorage.removeItem(KEY);
+localStorage.removeItem("gpmsc_admin");
+document.getElementById('email').disabled = false;
+document.getElementById('email').value = "";
+document.getElementById('fa').disabled = false;
+document.getElementById('fa').value = "";
+document.getElementById('lock5').value = "";
+showMsg("Kufunga kwa zamani kumefutwa. Jaza upya sasa.", "#22c55e");
 }
-
 function loadLocked(){
-  try{
-    var s = JSON.parse(localStorage.getItem(KEY));
-    if(s && s.email){
-      document.getElementById('email').value = s.email;
-      document.getElementById('email').disabled = true;
-      document.getElementById('fa').disabled = true;
-      document.getElementById('fa').value = "••••••";
-      return s;
-    }
-  }catch(e){}
-  return null;
+try{
+var s = JSON.parse(localStorage.getItem(KEY));
+if(s && s.email){
+document.getElementById('email').value = s.email;
+document.getElementById('email').disabled = true;
+document.getElementById('fa').disabled = true;
+document.getElementById('fa').value = "------";
+return s;
+}
+}catch(e){}
+return null;
 }
 var locked = loadLocked();
-
 async function hash(t){
-  var b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
-  return Array.from(new Uint8Array(b)).map(function(x){ return x.toString(16).padStart(2,"0"); }).join("");
+var b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+return Array.from(new Uint8Array(b)).map(function(x){ return x.toString(16).padStart(2,"0"); }).join("");
 }
-
 async function login(){
-  showMsg("Nimepokea kubonyeza kwako... Inahakiki...", "#22c55e");
-  var emailEl = document.getElementById('email');
-  var passEl = document.getElementById('pass');
-  var faEl = document.getElementById('fa');
-  var qrEl = document.getElementById('qr');
-  var btn = document.getElementById('btn');
-  var email = emailEl.value.trim();
-  var pass = passEl.value;
-  var fa = faEl.value.trim();
-  var qrValue = qrEl.value.trim();
-  var fbValue = document.getElementById('fbLink').href;
-
-  if(!email || !pass){ showMsg("Tafadhali jaza Email na Password."); return; }
-  if(!locked && (!fa || fa.length !== 6)){ showMsg("2FA lazima iwe tarakimu sita."); return; }
-
-  var digits = qrValue.replace(/\D/g, "");
-  var mafungu = qrValue.split("-");
-  var okMafungu = mafungu.every(function(g){ return g.length === 5 && /^\d{5}$/.test(g); });
-  if(qrValue !== QR_CODE_KAMILI || mafungu.length !== 12 || digits.length !== 60 || !okMafungu){
-    showMsg("KATALIWA: QR Code lazima iwe mafungu 12 ya namba tano tano.");
-    qrEl.value = QR_CODE_KAMILI;
-    return;
-  }
-  if(!fbValue.includes("1E4jsxMoAr") || fbValue !== FACEBOOK_LINK_KAMILI){
-    showMsg("KATALIWA: Facebook Link ya Security haipo sahihi.");
-    document.getElementById('fbLink').href = FACEBOOK_LINK_KAMILI;
-    return;
-  }
-  if(locked && email !== locked.email){ showMsg("Email imefungwa, haibadiliki kamwe. Bonyeza Futa Kufunga chini kama ni wewe."); emailEl.value = locked.email; return; }
-
-  try{
-    btn.disabled = true;
-    showMsg("Inahakiki kwenye Firebase...", "#22c55e");
-    await auth.signInWithEmailAndPassword(email, pass);
-    if(!locked){
-      var faHash = await hash(fa);
-      var qrHash = await hash(QR_DIGITS);
-      var fbHash = await hash(FACEBOOK_LINK_KAMILI);
-      locked = { email: email, faHash: faHash, qrHash: qrHash, fbHash: fbHash };
-      localStorage.setItem(KEY, JSON.stringify(locked));
-    }
-    showMsg("Karibu Mkuu! Unaingia...", "#22c55e");
-    localStorage.setItem("gpmsc_admin","yes");
-    setTimeout(function(){ window.location.href = "index.html"; }, 800);
-  }catch(e){
-    try{ await auth.signOut(); }catch(_){}
-    btn.disabled = false;
-    showMsg("Email au Password si sahihi. Kosa: " + e.code + " - " + e.message);
-  }
+showMsg("Nimepokea kubonyeza kwako... Inahakiki...", "#22c55e");
+var emailEl = document.getElementById('email');
+var passEl = document.getElementById('pass');
+var faEl = document.getElementById('fa');
+var qrEl = document.getElementById('qr');
+var btn = document.getElementById('btn');
+var email = emailEl.value.trim();
+var pass = passEl.value;
+var fa = faEl.value.trim();
+var qrValue = qrEl.value.trim();
+var fbValue = document.getElementById('fbLink').href;
+if(!email || !pass){ showMsg("Tafadhali jaza Email na Password."); return; }
+if(!locked && (!fa || fa.length !== 6)){ showMsg("2FA lazima iwe tarakimu sita."); return; }
+var digits = qrValue.replace(/\D/g, "");
+var mafungu = qrValue.split("-");
+var okMafungu = mafungu.every(function(g){ return g.length === 5 && /^\d{5}$/.test(g); });
+if(qrValue !== QR_CODE_KAMILI || mafungu.length !== 12 || digits.length !== 60 || !okMafungu){
+showMsg("KATALIWA: QR Code lazima iwe mafungu 12 ya namba tano tano.");
+qrEl.value = QR_CODE_KAMILI;
+return;
+}
+if(fbValue !== FACEBOOK_LINK_KAMILI){
+showMsg("KATALIWA: Facebook Link ya Security haipo sahihi.");
+document.getElementById('fbLink').href = FACEBOOK_LINK_KAMILI;
+return;
+}
+if(locked && email !== locked.email){ showMsg("Email imefungwa, haibadiliki kamwe."); emailEl.value = locked.email; return; }
+var lock5 = document.getElementById('lock5').value.trim().toLowerCase();
+var JIBU_LA_FOUNDER = "WEKA-JIBU-LA-FOUNDER-HAPA";
+if(lock5 === "haina jibu" || lock5 === "hakuna jibu" || lock5 === "undefined" || lock5 === "haina jibu kabisa"){
+showMsg("KATALIWA: WEWE NI HACKER. Jibu lipo, Founder analijua. Wewe hujui.");
+return;
+}
+if(lock5 !== JIBU_LA_FOUNDER.toLowerCase()){
+showMsg("KATALIWA: Jibu si sahihi. Founder pekee analijua.");
+return;
+}
+try{
+btn.disabled = true;
+showMsg("Inahakiki kwenye Firebase...", "#22c55e");
+await auth.signInWithEmailAndPassword(email, pass);
+if(!locked){
+var faHash = await hash(fa);
+var qrHash = await hash(QR_DIGITS);
+var fbHash = await hash(FACEBOOK_LINK_KAMILI);
+locked = { email: email, faHash: faHash, qrHash: qrHash, fbHash: fbHash };
+localStorage.setItem(KEY, JSON.stringify(locked));
+}
+showMsg("Karibu Mkuu! Unaingia...", "#22c55e");
+localStorage.setItem("gpmsc_admin","yes");
+setTimeout(function(){ window.location.href = "index.html"; }, 800);
+}catch(e){
+try{ await auth.signOut(); }catch(_){}
+btn.disabled = false;
+showMsg("Email au Password si sahihi. Kosa: " + e.code + " - " + e.message);
+}
 }
 </script>
 </body>
+<!-- PAD 1 - SECURITY CHECK OK -->
+<!-- PAD 2 - SECURITY CHECK OK -->
+<!-- PAD 3 - SECURITY CHECK OK -->
+<!-- PAD 4 - SECURITY CHECK OK -->
+<!-- PAD 5 - SECURITY CHECK OK -->
+<!-- PAD 6 - SECURITY CHECK OK -->
+<!-- PAD 7 - SECURITY CHECK OK -->
+<!-- PAD 8 - SECURITY CHECK OK -->
+<!-- PAD 9 - SECURITY CHECK OK -->
+<!-- PAD 10 - SECURITY CHECK OK -->
+<!-- PAD 11 - SECURITY CHECK OK -->
+<!-- PAD 12 - SECURITY CHECK OK -->
+<!-- PAD 13 - SECURITY CHECK OK -->
+<!-- PAD 14 - SECURITY CHECK OK -->
+<!-- PAD 15 - SECURITY CHECK OK -->
 </html>
+<!-- LINE 180 - SECURITY 5 DIVIDE 0 JIBU LIPO, FOUNDER ANALIJUA -->
