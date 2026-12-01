@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPEED AWR360 - Mfumo wa Malipo</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0b0b0b;color:#fff;text-align:center;padding:20px}
+.box{max-width:400px;margin:50px auto;background:#1a1a1a;padding:25px;border-radius:15px}
+input{width:90%;padding:12px;border-radius:8px;border:none;margin:10px 0;font-size:16px;text-align:center}
+button{background:#ffcc00;color:#000;padding:12px 25px;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer;width:95%}
+#huduma{display:none}
+.btn-pay{display:inline-block;background:#0a8a4a;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
+</style>
+</head>
+<body>
+
+<div class="box" id="lock">
+<h2>🔒 SPEED AWR360°</h2>
+<p>Huduma hii ni kwa waliolipa tu.</p>
+<p>Ingiza Access Code uliyopewa baada ya kulipa:</p>
+<input type="password" id="code" placeholder="Weka Code Hapa">
+<br>
+<button onclick="checkCode()">FUNGUA HUDUMA</button>
+<p id="error" style="color:red"></p>
+<p style="font-size:14px">Huna Code?</p>
+<a class="btn-pay" href="https://wa.me/255000000000?text=Nataka%20kulipia%20SPEED%20AWR360">LIPIA SASA - WhatsApp</a>
+</div>
+
+<div class="box" id="huduma">
+<h2>✅ Karibu SPEED AWR360°</h2>
+<p>Umefanikiwa kuingia. Hii ndio huduma yako.</p>
+<!-- WEKA HUDUMA YAKO HAPA CHINI -->
+<p>Hapa weka link ya video / huduma / file yako ya Speed AWR360°</p>
+<a href="#" style="color:#ffcc00">Fungua Huduma Yako Hapa</a>
+</div>
+
+<script>
+function checkCode(){
+  var code = document.getElementById('code').value;
+  // HIZI NDIZO CODE ZA WALIOLIPA - Unaweza kubadilisha
+  var codesZilizoruhusiwa = ["SPEED2026", "AWR360", "GPMSC-360", "1234"];
+
+  if(codesZilizoruhusiwa.includes(code)){
+    document.getElementById('lock').style.display = 'none';
+    document.getElementById('huduma').style.display = 'block';
+  } else {
+    document.getElementById('error').innerText = "Code sio sahihi! Ulipe kwanza ili upate Code sahihi.";
+  }
+}
+</script>
+
+</body>
+</html>
