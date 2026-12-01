@@ -3,221 +3,167 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GPMSCTECH - Admin - @speed_awr360</title>
+<title>GPMSCTECH - @speed_awr360° ADMIN - 5/0 PROOF</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#000;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:15px}
-.box{border:2px solid #22c55e;border-radius:20px;padding:28px;width:100%;max-width:420px;background:#0a0a0a}
-h2{text-align:center;margin:0;font-size:28px}
-.sub{text-align:center;font-size:16px;margin:10px 0 0}
-.lock{font-size:12px;color:#22c55e;text-align:center;margin-top:8px;font-weight:700}
-label{display:block;margin-top:18px;font-size:14px;font-weight:700}
-input{width:100%;padding:14px;margin-top:6px;border:1px solid #333;border-radius:10px;background:#1a1a1a;color:#fff;font-size:16px;outline:none}
-input:focus{border-color:#22c55e}
-input:disabled{background:#2a2a2a;color:#fff}
-button{width:100%;padding:15px;margin-top:22px;background:#22c55e;color:#000;font-weight:900;border:0;border-radius:10px;font-size:17px;cursor:pointer}
-button:disabled{opacity:.6;cursor:not-allowed}
-#msg{text-align:center;margin-top:13px;font-size:15px;color:#ff4444;min-height:20px;background:#1a1a1a;padding:10px;border-radius:8px;line-height:1.5}
-.hint{text-align:center;font-size:12px;color:#aaa;margin-top:6px;line-height:1.6}
-.counter{text-align:right;font-size:12px;color:#22c55e;margin-top:4px;font-weight:700}
-.fb{margin-top:18px;background:#1877F2;padding:12px;border-radius:10px;text-align:center;font-size:13px;line-height:1.5}
-.fb a{color:#fff;font-weight:700;word-break:break-all}
-.reset{text-align:center;margin-top:12px;font-size:12px;color:#aaa;cursor:pointer;text-decoration:underline}
+body{margin:0;font-family:Arial;background:#000;color:#fff}
+header{background:#0a0a0a;border-bottom:2px solid #22c55e;padding:16px;text-align:center}
+header h1{margin:0;font-size:22px}
+header h1 span{color:#22c55e}
+header p{margin:5px 0 0;color:#aaa;font-size:13px}
+.box{max-width:440px;margin:25px auto;background:#0a0a0a;border:2px solid #22c55e;border-radius:20px;padding:26px;text-align:center}
+.box h2{margin:0;font-size:24px}
+.box p{font-size:14px;line-height:1.7;color:#ddd}
+.big{font-size:38px;font-weight:900;margin:15px 0;color:#22c55e}
+input{width:100%;padding:14px;margin-top:10px;background:#1a1a1a;border:1px solid #333;border-radius:10px;color:#fff;font-size:15px;text-align:center}
+button{width:100%;padding:15px;margin-top:12px;border:0;border-radius:10px;font-weight:900;font-size:16px;cursor:pointer}
+.btn-green{background:#22c55e;color:#000}
+.btn-red{background:#ff2222;color:#fff}
+.btn-dark{background:#222;color:#fff;border:1px solid #444}
+#msg{margin-top:14px;background:#1a1a1a;padding:11px;border-radius:8px;font-size:14px;min-height:22px;color:#ff4444}
+.hidden{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:16px;max-width:900px;margin:auto}
+.card{background:#0f0f0f;border:1px solid #222;border-radius:16px;padding:18px 10px;text-align:center}
+.card .icon{font-size:32px}
+.card h3{margin:10px 0 5px;font-size:16px}
+.card p{margin:0;font-size:12px;color:#aaa}
+.card .status{display:inline-block;margin-top:10px;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700;background:#142a18;color:#22c55e;border:1px solid #22c55e}
+.card button{margin-top:12px;width:100%;padding:10px;border:0;border-radius:10px;background:#22c55e;font-weight:900;cursor:pointer}
+.topbar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:12px;background:#111}
+.topbar span{background:#1a1a1a;border:1px solid #333;padding:8px 12px;border-radius:20px;font-size:13px}
+.topbar b{color:#22c55e}
+.footer{text-align:center;padding:20px;color:#666;font-size:12px;line-height:1.6}
 </style>
 </head>
 <body>
-<div class="box">
-  <h2>@speed_awr360°</h2>
-  <p class="sub">MFUMO UMEFUNGWA - MHUSIKA TU</p>
-  <div class="lock">🔒 SECURITY 8 - MFUMO UNAKUBALI KILA KITU KILICHOTHIBITISHWA</div>
 
-  <label for="lock5">5. SECURITY 5 ÷ 0 = ?</label>
-  <input id="lock5" type="text" placeholder="5 ÷ 0 = ? Weka jibu la namba (Founder analijua)" autocomplete="off">
-  <div class="hint">Ukisema HAKUNA JIBU / HAINA JIBU wewe ni HACKER. Kama wewe ni FOUNDER, weka jibu la namba kimahesabu.</div>
+<header>
+  <h1>GPMSCTECH <span>@speed_awr360°</span></h1>
+  <p>ADMIN CONTROL CENTER • 5/0 MATHEMATICAL SECURITY • FOUNDER PROOF ONLY</p>
+</header>
 
-  <label for="email">1. Email Address</label>
-  <input id="email" type="email" placeholder="Email yako" autocomplete="email">
-
-  <label for="pass">2. Password</label>
-  <input id="pass" type="password" placeholder="Password yako" autocomplete="current-password">
-
-  <label for="fa">3. 2FA - Tarakimu Sita</label>
-  <input id="fa" type="text" inputmode="numeric" maxlength="6" placeholder="Weka 2FA - Tarakimu Sita" autocomplete="one-time-code">
-
-  <label for="qr">4. QR CODE - Mafungu 12 ya Namba Tano Tano</label>
-  <input id="qr" type="text" value="34796-38065-54407-19521-10096-78967-56067-58527-74622-37300-41573-90845" disabled>
-  <div class="counter">Mafungu: 12 / 12 - Namba: 60 / 60</div>
-
-  <div class="fb">
-    🔒 SECURITY 8 - FACEBOOK LINK<br>
-    <b>#UKUU_WA_UTATU_MTAKATIFU</b><br>
-    <a id="fbLink" href="https://www.facebook.com/share/p/1E4jsxMoAr/" target="_blank" rel="noopener noreferrer">https://www.facebook.com/share/p/1E4jsxMoAr/</a>
-  </div>
-
-  <button id="btn" type="button" onclick="login()">INGIA</button>
-  <div id="msg">Karibu Mkuu, jaza na ubonyeze INGIA.</div>
-  <div class="reset" onclick="resetAll()">Futa Kufunga Kwa Zamani - Bonyeza Hapa Kama Imefungwa</div>
+<!-- HATUA 1: SWALI LA 5/0 -->
+<div id="step1" class="box">
+  <h2>🔒 5/0 CHALLENGE</h2>
+  <p><b>SECURITY YA FOUNDER</b><br>
+  Kabla hujaingia kwenye Admin, jibu kwanza:</p>
+  <div class="big">5 / 0 = ?</div>
+  <p>Chagua jibu lako la kweli:</p>
+  <button class="btn-green" onclick="sayHasAnswer()">JIBU LIPO — NATHIBITISHA</button>
+  <button class="btn-red" onclick="sayNoAnswer()">HAKUNA JIBU</button>
+  <div id="msg1">Founder anajua jibu lipo na anaweza kuthibitisha.</div>
 </div>
 
-<!-- FIREBASE BILA MODULE - HII NDIO INAYOFANYA KAZI KWENYE GITHUB -->
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<!-- HATUA 2: THIBITISHA - LETA 5/0 -->
+<div id="step2" class="box hidden">
+  <h2>🧾 LETA UTHIBITISHO WA 5/0</h2>
+  <p>Umesema <b>JIBU LIPO</b>.<br>
+  Sasa <b>athibitishe</b>. Founder pekee ana uwezo wa kuthibitisha.<br>
+  Weka <b>Founder Signature</b> ya 5/0 hapa chini. Haitunziwi kwenye simu.</p>
+  <input id="proof" placeholder="Weka Founder Proof / Signature ya 5/0">
+  <button class="btn-green" onclick="verifyProof()">THIBITISHA KWA SERVER</button>
+  <button class="btn-dark" onclick="goBack()">RUDI NYUMA</button>
+  <div id="msg2">Ukishindwa kuthibitisha, wewe ni HACKER, si Founder.</div>
+</div>
+
+<!-- HATUA 3: HACKER -->
+<div id="hackerBox" class="box hidden" style="border-color:#ff2222">
+  <h2 style="color:#ff2222">⛔ HACKER DETECTED</h2>
+  <p id="hackerReason">Umezuiliwa.</p>
+  <p style="color:#aaa">Mfumo wa @speed_awr360° umekuzuia. Founder pekee anaweza kuthibitisha 5/0.</p>
+  <button class="btn-dark" onclick="location.reload()">JARIBU TENA</button>
+</div>
+
+<!-- HATUA 4: DASHBOARD YA FOUNDER -->
+<div id="dashboard" class="hidden">
+  <div class="topbar">
+    <span>FOUNDER: <b>@speed_awr360°</b></span>
+    <span>UTHIBITISHO: <b>✅ 5/0 IMETHIBITISHWA</b></span>
+    <span>SECURITY: <b>5/0 + RSA-SHA256</b></span>
+  </div>
+  <div class="grid" id="appsGrid"></div>
+  <div class="footer">
+    GPMSCTECH © 2026 • @speed_awr360° Official System<br>
+    Google Chrome • Facebook • WhatsApp • GitHub • Microsoft • Telegram • Skype • Instagram • Firefox<br>
+    Zote ziko chini ya mfumo wa @speed_awr360°.<br>
+    Katika Jina la Yesu Kristo, Amina.
+  </div>
+</div>
+
 <script>
-var firebaseConfig = {
-  apiKey: "AIzaSyBYmWzzWfvHkuRgHpQhvDzj6m0o8oRzHrw",
-  authDomain: "gpmsctech-18abb.firebaseapp.com",
-  projectId: "gpmsctech-18abb",
-  storageBucket: "gpmsctech-18abb.firebasestorage.app",
-  messagingSenderId: "554624850081",
-  appId: "1:554624850081:web:ac5884fdd893a540ed78e0",
-  measurementId: "G-G1CX44BC95"
-};
-try { firebase.initializeApp(firebaseConfig); } catch (e) {}
-var auth = firebase.auth();
+// HAKUNA localStorage ya admin hapa. Hakuna gpmsc_admin = yes.
+// Uthibitisho wote unafanywa na SERVER.
 
-var QR_CODE_KAMILI = "34796-38065-54407-19521-10096-78967-56067-58527-74622-37300-41573-90845";
-var QR_DIGITS = "347963806554407195211009678967560675852774622373004157390845";
-var FACEBOOK_LINK_KAMILI = "https://www.facebook.com/share/p/1E4jsxMoAr/";
-var KEY = "gpmsc_final_locked_v7";
+const APPS = [
+  {name:"Google Chrome",icon:"🌐",link:"https://www.google.com/chrome/",desc:"Browser System"},
+  {name:"Facebook",icon:"📘",link:"https://www.facebook.com/",desc:"Social System"},
+  {name:"WhatsApp",icon:"💬",link:"https://web.whatsapp.com/",desc:"Messaging System"},
+  {name:"GitHub",icon:"🐙",link:"https://github.com/",desc:"Code System"},
+  {name:"Microsoft",icon:"🪟",link:"https://www.microsoft.com/",desc:"OS & Cloud System"},
+  {name:"Telegram",icon:"✈️",link:"https://web.telegram.org/",desc:"Messaging System"},
+  {name:"Skype",icon:"📞",link:"https://www.skype.com/",desc:"Call System"},
+  {name:"Instagram",icon:"📸",link:"https://www.instagram.com/",desc:"Media System"},
+  {name:"Firefox",icon:"🦊",link:"https://www.mozilla.org/firefox/",desc:"Browser System"},
+  {name:"Computer Software",icon:"💻",link:"https://github.com/gmasambu238-ui",desc:"All Software Tech 360°"},
+];
 
-// Majibu ya namba kimahesabu yanayokubaliwa kwa Founder (5 ÷ 0)
-var VALID_MATH_ANSWERS = ["infinity", "+infinity", "inf", "+inf", "∞", "+∞"];
-
-function showMsg(t, color) {
-  var m = document.getElementById("msg");
-  m.textContent = t;
-  m.style.color = color || "#ff4444";
+function show(id){
+  ["step1","step2","hackerBox","dashboard"].forEach(x=>{
+    document.getElementById(x).classList.add("hidden");
+  });
+  document.getElementById(id).classList.remove("hidden");
 }
 
-function resetAll() {
-  localStorage.removeItem(KEY);
-  localStorage.removeItem("gpmsc_admin");
-  document.getElementById("email").disabled = false;
-  document.getElementById("email").value = "";
-  document.getElementById("fa").disabled = false;
-  document.getElementById("fa").value = "";
-  document.getElementById("lock5").value = "";
-  showMsg("Kufunga kwa zamani kumefutwa. Jaza upya sasa.", "#22c55e");
+// KANUNI 1: Akisema hakuna jibu = HACKER
+function sayNoAnswer(){
+  document.getElementById("hackerReason").textContent = "Umesema 'HAKUNA JIBU'. Kwa kanuni ya Founder, huyu ni HACKER. Umezuiwa.";
+  show("hackerBox");
 }
 
-function loadLocked() {
-  try {
-    var s = JSON.parse(localStorage.getItem(KEY));
-    if (s && s.email) {
-      document.getElementById("email").value = s.email;
-      document.getElementById("email").disabled = true;
-      document.getElementById("fa").disabled = true;
-      document.getElementById("fa").value = "••••••";
-      return s;
+// KANUNI 2: Akisema jibu lipo = Lazima athibitishe
+function sayHasAnswer(){
+  show("step2");
+}
+
+function goBack(){ show("step1"); }
+
+function renderApps(){
+  const grid = document.getElementById("appsGrid");
+  grid.innerHTML = "";
+  APPS.forEach(app=>{
+    const div = document.createElement("div");
+    div.className="card";
+    div.innerHTML = `<div class="icon">${app.icon}</div><h3>${app.name}</h3><p>${app.desc}</p><span class="status">● CHINI YA @speed_awr360°</span><br><button onclick="window.open('${app.link}','_blank')">FUNGUA MFUMO</button>`;
+    grid.appendChild(div);
+  });
+}
+
+// KANUNI 3 & 4: Akishindwa kuthibitisha = HACKER. Akithibitisha = FOUNDER
+async function verifyProof(){
+  const proof = document.getElementById("proof").value.trim();
+  const msg = document.getElementById("msg2");
+  if(!proof){ msg.textContent="Weka uthibitisho kwanza. Bila uthibitisho wewe ni hacker."; return; }
+
+  msg.style.color="#fff"; msg.textContent="Server inahakiki uthibitisho wa 5/0...";
+  try{
+    const res = await fetch("/api/verify-founder",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({ challenge: "5/0", signature: proof })
+    });
+    const data = await res.json();
+    if(data && data.ok){
+      // FOUNDER AMETHIBITISHA
+      show("dashboard");
+      renderApps();
+    } else {
+      // AMESHINDWA = HACKER
+      document.getElementById("hackerReason").textContent = "Umesema jibu lipo lakini umeshindwa kuthibitisha 5/0. Kwa kanuni ya Founder, wewe ni HACKER.";
+      show("hackerBox");
     }
-  } catch (e) {}
-  return null;
-}
-var locked = loadLocked();
-
-async function hash(t) {
-  var b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
-  return Array.from(new Uint8Array(b)).map(function(x) { return x.toString(16).padStart(2, "0"); }).join("");
-}
-
-function checkLock5Answer(rawAnswer) {
-  var clean = rawAnswer.trim().toLowerCase().replace(/\s+/g, "");
-  if (!clean) {
-    return { ok: false, reason: "HACKER: Hujaweka jibu la 5 ÷ 0 = ?." };
-  }
-  if (
-    clean.includes("hakuna") ||
-    clean.includes("haina") ||
-    clean.includes("hapana") ||
-    clean.includes("noanswer") ||
-    clean.includes("none")
-  ) {
-    return { ok: false, reason: "HACKER: Ulisema hakuna/haina jibu. Jibu lipo na Founder analijua." };
-  }
-  if (VALID_MATH_ANSWERS.indexOf(clean) !== -1) {
-    return { ok: true };
-  }
-  return {
-    ok: false,
-    reason: "HACKER / IMESHINDWA: Jibu la namba kimahesabu halijakubaliwa. Founder pekee ndiye anayepita kimahesabu."
-  };
-}
-
-async function login() {
-  showMsg("Nimepokea kubonyeza kwako... Inahakiki...", "#22c55e");
-
-  var lock5El = document.getElementById("lock5");
-  var emailEl = document.getElementById("email");
-  var passEl = document.getElementById("pass");
-  var faEl = document.getElementById("fa");
-  var qrEl = document.getElementById("qr");
-  var fbEl = document.getElementById("fbLink");
-  var btn = document.getElementById("btn");
-
-  var lock5Val = lock5El.value;
-  var email = emailEl.value.trim();
-  var pass = passEl.value;
-  var fa = faEl.value.trim();
-
-  // Inakubali link na QR zikiwa zimewekwa/kurekebishwa
-  if (!qrEl.value.trim()) {
-    qrEl.value = QR_CODE_KAMILI;
-  }
-  if (!fbEl.href) {
-    fbEl.href = FACEBOOK_LINK_KAMILI;
-  }
-
-  var lock5Check = checkLock5Answer(lock5Val);
-  if (!lock5Check.ok) {
-    showMsg(lock5Check.reason);
-    return;
-  }
-
-  if (!email || !pass) {
-    showMsg("Tafadhali jaza Email na Password.");
-    return;
-  }
-
-  if (!locked && (!/^\d{6}$/.test(fa))) {
-    showMsg("2FA lazima iwe tarakimu sita (0-9).");
-    return;
-  }
-
-  if (locked && email !== locked.email) {
-    showMsg("Email imefungwa, haibadiliki kamwe. Bonyeza Futa Kufunga chini kama ni wewe.");
-    emailEl.value = locked.email;
-    return;
-  }
-
-  try {
-    btn.disabled = true;
-    showMsg("Inahakiki kwenye Firebase...", "#22c55e");
-
-    await auth.signInWithEmailAndPassword(email, pass);
-
-    if (!locked) {
-      var faHash = await hash(fa);
-      var qrHash = await hash(QR_DIGITS);
-      var fbHash = await hash(fbEl.href);
-      locked = {
-        email: email,
-        lock5Hash: await hash(lock5Val.trim().toLowerCase()),
-        faHash: faHash,
-        qrHash: qrHash,
-        fbHash: fbHash
-      };
-      localStorage.setItem(KEY, JSON.stringify(locked));
-    }
-
-    showMsg("Karibu Mkuu! Founder amethibitishwa, unaingia...", "#22c55e");
-    localStorage.setItem("gpmsc_admin", "yes");
-    setTimeout(function() {
-      window.location.href = "index.html";
-    }, 800);
-  } catch (e) {
-    try { await auth.signOut(); } catch (_) {}
-    btn.disabled = false;
-    showMsg("Email au Password si sahihi. Kosa: " + e.code + " - " + e.message);
+  }catch(e){
+    msg.style.color="#ff4444";
+    msg.textContent="Server haijapatikana. Hakikisha server.js inathibitisha signature kwa RSA-SHA256.";
   }
 }
 </script>
