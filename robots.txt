@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# GPMSCTECH SYSTEM - @speed_awr360° - LICENSE REQUIRED
+# Owner: Garaji Joseph Masambu - @speed_awr360°
