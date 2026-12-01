@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPEED AWR360° - Lipa Kwanza</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0b0b0b;color:#fff;text-align:center;padding:20px;margin:0}
+.box{max-width:420px;margin:20px auto;background:#1a1a1a;padding:25px;border-radius:15px}
+input{width:90%;padding:12px;border-radius:8px;border:none;margin:10px 0;font-size:16px;text-align:center}
+button{background:#ffcc00;color:#000;padding:12px 25px;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer;width:95%}
+#huduma{display:none}
+.pay-box{background:#fff;color:#000;padding:15px;border-radius:12px;margin-top:15px}
+.pay-box img{width:100%;max-width:300px;border-radius:10px}
+.lipa-namba{background:#0b3d91;color:#fff;font-size:28px;font-weight:bold;letter-spacing:5px;padding:10px;border-radius:8px;margin:10px 0}
+.btn-green{display:inline-block;background:#0a8a4a;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:10px}
+</style>
+</head>
+<body>
+
+<div class="box" id="lock">
+<h2>🔒 SPEED AWR360°</h2>
+<p>Huduma hii ni kwa waliolipa tu.</p>
+
+<div class="pay-box">
+<h3 style="color:#0a8a4a;margin:0">LIPA HAPA - CRDB TIPS</h3>
+<p>Scan QR au Lipa kwa Namba:</p>
+<img src="lipa.jpg" alt="Lipa Hapa QR">
+<p>LIPA NAMBA:</p>
+<div class="lipa-namba">10055686</div>
+<p><b>GARAJI JOSEPH MASAMBU</b></p>
+<p style="font-size:13px">Lipa kwa kadi, Mabenki na Mitandao ya simu</p>
+<p style="font-size:13px;color:#555">Baada ya kulipa, tuma screenshot ya muamala WhatsApp upate Code.</p>
+<a class="btn-green" href="https://wa.me/255000000000?text=Nimelipa%20SPEED%20AWR360%2C%20Lipa%20Namba%2010055686%20-%20Nipe%20Code">NIMELIPA - TUMA RISITI</a>
+</div>
+
+<hr>
+<p>Ingiza Access Code uliyopewa:</p>
+<input type="password" id="code" placeholder="Weka Code Hapa">
+<br>
+<button onclick="checkCode()">FUNGUA HUDUMA</button>
+<p id="error" style="color:red"></p>
+</div>
+
+<div class="box" id="huduma">
+<h2>✅ Karibu SPEED AWR360°</h2>
+<p>Umefanikiwa kuingia.</p>
+<p>Hapa weka link ya huduma yako halisi.</p>
+<a href="#" style="color:#ffcc00">Fungua Huduma Yako Hapa</a>
+</div>
+
+<script>
+function checkCode(){
+  var code = document.getElementById('code').value;
+  var codesZilizoruhusiwa = ["SPEED2026", "AWR360", "GPMSC-360", "1234"];
+  if(codesZilizoruhusiwa.includes(code)){
+    document.getElementById('lock').style.display = 'none';
+    document.getElementById('huduma').style.display = 'block';
+  } else {
+    document.getElementById('error').innerText = "Code sio sahihi! Lipa kwanza ili upate Code sahihi.";
+  }
+}
+</script>
+
+</body>
+</html>
