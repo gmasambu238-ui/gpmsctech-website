@@ -13,7 +13,7 @@ body{background:#061329;color:white}
 header{background:#102747;padding:24px 12px;text-align:center;border-bottom:3px solid #d9b34e}
 header h1{color:#e7c15c;font-size:27px;cursor:pointer}
 header p{font-size:12px;margin-top:8px;color:#ddd}
-.logo-spin{width:110px;height:110px;border-radius:50%;border:3px solid #d9b34e;object-fit:cover;animation:spin 8s linear infinite;box-shadow:0 0 25px #d9b34e;margin-bottom:10px;cursor:pointer}
+.logo-spin{width:116px;height:116px;border-radius:50%;border:3px solid #d9b34e;object-fit:cover;animation:spin 8s linear infinite;box-shadow:0 0 25px #d9b34e;margin-bottom:10px;cursor:pointer;background:#040b18}
 @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 .live-clock{background:#061329;border:1px solid #d9b34e;color:#e7c15c;padding:8px 14px;border-radius:20px;display:inline-block;font-weight:bold;font-size:14px;margin-top:10px;cursor:pointer}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;background:#0c203d;padding:12px;position:sticky;top:0;z-index:99}
@@ -75,7 +75,7 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 <div class="praise-bar" onclick="showInfo('PRAISE','PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN. Hii ndiyo msingi wa GPMSCTECH. Kila kazi tunaanza na Mungu.')">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY,<br>JESUS CHRIST GOD ALMIGHTY,<br>AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN. <br><small>▼ Bonyeza hapa kuona maana yake</small></div>
 
 <header>
-<img src="logo.png" alt="GPMSCTECH Logo" class="logo-spin" onclick="showInfo('GPMSCTECH LOGO','Hii ni logo rasmi ya GPMSCTECH. Inazunguka 360° kumaanisha teknolojia inazunguka dunia nzima. Ukibonyeza hapa umeiona.')">
+<img id="mainLogo" alt="GPMSCTECH Logo" class="logo-spin" onclick="showInfo('GPMSCTECH LOGO','Hii ni logo rasmi ya GPMSCTECH. Inazunguka 360° kumaanisha teknolojia inazunguka dunia nzima. Ukibonyeza hapa umeiona.')">
 <h1 onclick="showInfo('@speed_awr360°','@speed_awr360° ni jina rasmi la mfumo wako. 360° = inahudumia pande zote za dunia. speed = kazi haraka. awr = jina lako la kipekee.')"> @speed_awr360° </h1>
 <p>OFFICIAL GLOBAL TECHNOLOGY ADMINISTRATION SYSTEM</p>
 <p>NEW GLOBAL BASE FOR COMPUTER SOFTWARE TECHNOLOGY</p>
@@ -84,7 +84,7 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 </header>
 
 <nav>
-<a href="#founder">Security & Login</a>
+<a href="#founder">Security &amp; Login</a>
 <a href="#dashboard" class="founder-only hidden">Dashboard</a>
 <a href="#security" class="founder-only hidden">Security</a>
 <a href="#applications" class="founder-only hidden">Applications</a>
@@ -96,19 +96,18 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 
 <!-- FOUNDER LOGIN + QR SECURITY CODE, QR IMAGE, LINK & FIREBASE PAYMENT GATE -->
 <section id="founder">
-<h2>SECURITY KEY, QR CODE, LINK & PAYMENT GATE</h2>
+<h2>SECURITY KEY, QR CODE, LINK &amp; PAYMENT GATE</h2>
 
 <div class="panel" id="loginPanel">
 <h3 class="gold">1. FOUNDER LOGIN - PASSWORD PEKEE</h3>
 <p>Vipengele vyote vya mfumo vimefichwa na kulindwa. Ingiza Founder Password yako ili ufungue mfumo wote.</p>
-<input type="password" id="founderPassword" class="pass-input" placeholder="Ingiza Founder Password hapa..." onkeydown="if(event.key==='Enter')submitProof()">
+<input type="password" id="founderPassword" class="pass-input" autocomplete="off" placeholder="Ingiza Founder Password hapa..." onkeydown="if(event.key==='Enter')submitProof()">
 <button onclick="submitProof()">THIBITISHA PASSWORD - FUNGUA MFUMO</button>
-<button class="secondary" onclick="togglePass()">ONYESHA / FICHA PASSWORD</button>
 
 <hr style="border:0;border-top:1px solid #345477;margin:18px 0">
 
 <h3 class="gold">2. MIFUMO YA ULINZI (THE QR SECURITY CODE) + QR + LINK + FIREBASE</h3>
-<p>Weka au tumia QR Security Code / Security Key iliyoidhinishwa. Mfumo hukagua hali ya malipo (`PAID` & `ACTIVE` & muda haujaisha) kupitia Firebase Firestore.</p>
+<p>Weka au tumia QR Security Code / Security Key iliyoidhinishwa. Mfumo hukagua hali ya malipo (`PAID` &amp; `ACTIVE` &amp; muda haujaisha) kupitia Firebase Firestore.</p>
 
 <div class="qr-code-chip">
   <span>QR-1: <b>34796 38065 54407 19521</b></span>
@@ -124,7 +123,7 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 </div>
 
 <input type="text" id="qrSecurityInput" class="pass-input" placeholder="Weka au tumia QR Security Code / Security Key hapa..." onkeydown="if(event.key==='Enter')verifyQrSecurity()" oninput="updateQrPreview()">
-<button onclick="verifyQrSecurity()">THIBITISHA QR SECURITY CODE & MALIPO</button>
+<button onclick="verifyQrSecurity()">THIBITISHA QR SECURITY CODE &amp; MALIPO</button>
 <button class="secondary" onclick="copyQrAccessLink()">📋 NAKILI QR LINK (?qr=...)</button>
 
 <div class="qr-box">
@@ -175,7 +174,7 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 <section id="security" class="founder-only hidden">
 <h2>SECURITY CONTROL CENTER - Bonyeza Kila Kanuni</h2>
 <div class="panel">
-<div class="rule" onclick="showInfo('KANUNI 1','Founder anaingia kwa Password yake ya siri pekee (GPMSC-FOUNDER-2026) au kupitia QR Security Codes zilizothibitishwa. Usimpe mtu yeyote asiyeruhusiwa.')"><b>1. Founder Password &amp; QR Security Codes ▼</b></div>
+<div class="rule" onclick="showInfo('KANUNI 1','Founder anaingia kwa siri yake ya Founder Password au kupitia QR Security Codes zilizothibitishwa. Usimpe mtu yeyote asiyeruhusiwa.')"><b>1. Founder Password &amp; QR Security Codes ▼</b></div>
 <div class="rule" onclick="showInfo('KANUNI 2','Asiyelipa au Asiye na Key/QR iliyolipiwa na iliyo ACTIVE = LOCKED / HACKER. Mfumo unamzuia mara moja na kuandika kwenye Log.')"><b>2. Asiyelipa au Asiye na Key = LOCKED / HACKER ▼</b></div>
 <div class="rule" onclick="showInfo('KANUNI 3','Founder pekee ana uwezo wa kuingia, kuona na kubadilisha mfumo. Mtu mwingine hawezi. Hii ndiyo inayomfanya Founder awe wa kipekee.')"><b>3. Founder pekee ana uwezo ▼</b></div>
 <div class="rule" onclick="showInfo('KANUNI 4','Saa na Mfumo vinafanya kazi muda wote - 24/7. Hata ukifunga simu, mfumo ukiwa mtandaoni unaendelea. Saa ya Mwanza inatembea kila sekunde.')"><b>4. Saa na Mfumo 24/7 ▼</b></div>
@@ -275,7 +274,7 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 </main>
 
 <footer onclick="window.scrollTo({top:0,behavior:'smooth'});showInfo('MWISHO','Umefika mwisho wa mfumo. Bonyeza hapa kurudi juu. Asante Founder.')">
-<img src="logo.png" alt="GPMSCTECH" class="logo-spin" style="width:60px;height:60px">
+<img id="footerLogo" alt="GPMSCTECH" class="logo-spin" style="width:60px;height:60px">
 <p>PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
 <p>@speed_awr360° OFFICIAL TECHNOLOGY SYSTEM</p>
 <p>Based in Mwanza, Tanzania, Serving the World</p>
@@ -295,12 +294,60 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 <script>
 "use strict";
 
-const FOUNDER_PASS = "GPMSC-FOUNDER-2026";
+const FOUNDER_PASS = "Awr360@2026";
 const AUTHORIZED_QR_CODES = [
   "34796 38065 54407 19521",
   "10096 78967 56067 58527",
   "74622 37300 41573 90845"
 ];
+
+function createGpmsctechLogoDataUrl(){
+  const svg = `
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+    <defs>
+      <radialGradient id="bgGlow" cx="50%" cy="45%" r="55%">
+        <stop offset="0%" stop-color="#113878"/>
+        <stop offset="65%" stop-color="#061633"/>
+        <stop offset="100%" stop-color="#020814"/>
+      </radialGradient>
+      <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ffe785"/>
+        <stop offset="50%" stop-color="#d4a024"/>
+        <stop offset="100%" stop-color="#8f6208"/>
+      </linearGradient>
+      <linearGradient id="blueArc" x1="0%" y1="100%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0055ff"/>
+        <stop offset="55%" stop-color="#29b6f6"/>
+        <stop offset="100%" stop-color="#80d8ff"/>
+      </linearGradient>
+    </defs>
+    <circle cx="150" cy="150" r="148" fill="url(#bgGlow)"/>
+    <circle cx="150" cy="128" r="68" fill="#0d47a1" stroke="#4fc3f7" stroke-width="2.5"/>
+    <path d="M126 76 C142 74, 160 80, 166 94 C172 106, 158 118, 150 128 C144 136, 156 146, 152 160 C148 172, 134 176, 128 164 C122 150, 118 134, 110 122 C102 108, 110 82, 126 76 Z" fill="#2e7d32" stroke="#81c784" stroke-width="1.5"/>
+    <path d="M168 84 C184 86, 196 100, 192 116 C188 128, 174 132, 168 122 C164 112, 160 94, 168 84 Z" fill="#388e3c" stroke="#81c784" stroke-width="1.2"/>
+    <path d="M92 96 C104 94, 112 106, 106 118 C100 128, 88 124, 86 112 C84 104, 86 98, 92 96 Z" fill="#43a047"/>
+    <g stroke="#80d8ff" stroke-width="1.1" fill="#ffffff" opacity="0.9">
+      <line x1="112" y1="104" x2="138" y2="112"/>
+      <line x1="138" y1="112" x2="174" y2="106"/>
+      <line x1="138" y1="112" x2="144" y2="148"/>
+      <line x1="144" y1="148" x2="178" y2="142"/>
+      <circle cx="112" cy="104" r="2.6"/>
+      <circle cx="138" cy="112" r="3"/>
+      <circle cx="174" cy="106" r="2.6"/>
+      <circle cx="144" cy="148" r="2.8"/>
+      <circle cx="178" cy="142" r="2.4"/>
+    </g>
+    <path d="M44 152 C42 84, 104 42, 178 48 C218 52, 248 74, 258 104 C236 80, 202 66, 162 66 C102 66, 56 104, 52 156 Z" fill="url(#goldRing)"/>
+    <path d="M256 108 C260 174, 198 218, 122 210 C82 206, 52 184, 42 154 C64 178, 98 192, 138 192 C198 192, 244 154, 248 104 Z" fill="url(#blueArc)"/>
+    <rect x="24" y="182" width="252" height="44" rx="8" fill="#040d1f" stroke="#d9b34e" stroke-width="2" opacity="0.95"/>
+    <text x="150" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="27" letter-spacing="1" fill="#ffd54f" stroke="#0d47a1" stroke-width="0.8">GPMSCTECH</text>
+  </svg>`;
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.trim());
+}
+
+const GPMSC_LOGO_SRC = createGpmsctechLogoDataUrl();
+document.getElementById("mainLogo").src = GPMSC_LOGO_SRC;
+document.getElementById("footerLogo").src = GPMSC_LOGO_SRC;
 
 let currentSoftKey = "dev";
 
@@ -451,11 +498,6 @@ function showInfo(title, text){
   document.getElementById("popupText").textContent = text;
   document.getElementById("popup").classList.remove("hidden");
   logActivity("Opened info: " + title);
-}
-
-function togglePass(){
-  const p = document.getElementById("founderPassword");
-  p.type = p.type === "password" ? "text" : "password";
 }
 
 function fillQrCode(code){
