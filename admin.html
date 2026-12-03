@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>@speed_awr360° Official Admin - 5/0 Kanuni ya Founder</title>
+<title>@speed_awr360° Official Admin</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
 body{background:#061329;color:white}
-.praise-bar{background:#d9b34e;color:#061329;text-align:center;padding:10px 12px;font-weight:900;font-size:12px;line-height:1.6;letter-spacing:.3px}
+.praise-bar{background:#d9b34e;color:#061329;text-align:center;padding:10px 12px;font-weight:900;font-size:12px;line-height:1.6}
 header{background:#102747;padding:24px 12px;text-align:center;border-bottom:3px solid #d9b34e}
 header h1{color:#e7c15c;font-size:27px}
 header p{font-size:12px;margin-top:8px;color:#ddd}
 .logo-spin{width:110px;height:110px;border-radius:50%;border:3px solid #d9b34e;object-fit:cover;animation:spin 8s linear infinite;box-shadow:0 0 25px #d9b34e;margin-bottom:10px}
 @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.live-clock{background:#061329;border:1px solid #d9b34e;color:#e7c15c;padding:8px 14px;border-radius:20px;display:inline-block;font-weight:bold;font-size:14px;margin-top:10px;letter-spacing:1px}
+.live-clock{background:#061329;border:1px solid #d9b34e;color:#e7c15c;padding:8px 14px;border-radius:20px;display:inline-block;font-weight:bold;font-size:14px;margin-top:10px}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;background:#0c203d;padding:12px}
 nav a{color:white;text-decoration:none;padding:9px;font-size:12px}
 main{max-width:1100px;margin:auto;padding:16px}
@@ -24,11 +24,11 @@ h3{margin-bottom:12px}
 .card{text-align:center}
 .card strong{display:block;color:#e7c15c;font-size:22px;margin:8px}
 .card p,.panel p{font-size:13px;line-height:1.8;color:#d1dbea}
-input,textarea{width:100%;padding:13px;margin:10px 0;background:#061329;border:1px solid #456487;border-radius:6px;color:white}
-button{background:#d9b34e;color:#061329;border:0;padding:12px 16px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px 0;width:100%}
+input{width:100%;padding:14px;margin:10px 0;background:#061329;border:1px solid #456487;border-radius:6px;color:white;text-align:center;font-size:16px}
+button{background:#d9b34e;color:#061329;border:0;padding:13px 16px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px 0;width:100%;font-size:16px}
 .secondary{background:#315477;color:white}
 .btn-red{background:#ff2222;color:white}
-.status{padding:12px;background:#061329;border-radius:6px;margin-top:12px;font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.status{padding:12px;background:#061329;border-radius:6px;margin-top:12px;font-size:13px;line-height:1.7}
 .gold{color:#e7c15c}
 .app a{display:block;background:#d9b34e;color:#061329;text-decoration:none;padding:10px;border-radius:5px;font-size:12px;font-weight:bold;margin-top:12px}
 .app{background:#102747;border:1px solid #345477;border-radius:9px;padding:15px;text-align:center}
@@ -71,16 +71,148 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 <div class="card"><strong id="clockCard">--:--:--</strong><p>Live System Time - Mwanza</p></div>
 </div>
 </section>
+
 <section id="founder">
 <h2>FOUNDER AUTHENTICATION CENTER</h2>
-<div class="panel" id="challengePanel">
-<h3 class="gold">5/0 VERIFICATION CHALLENGE - KANUNI YA FOUNDER</h3>
-<p><b>Swali: 5 ÷ 0 = ?</b><br>Founder anajua jibu lipo na anaweza kuthibitisha. Mtu akisema hakuna jibu ni HACKER.</p>
-<p style="font-size:30px;text-align:center;font-weight:900;color:#e7c15c;margin:10px 0">5 / 0 = ?</p>
-<button onclick="answerChallenge('exists')">JIBU LIPO — NATHIBITISHA</button>
-<button class="btn-red" onclick="answerChallenge('none')">HAKUNA JIBU</button>
-<div id="challengeResult" class="status">Subiri uthibitisho... Founder pekee anaweza kuthibitisha 5/0.</div>
-<div id="proofArea" class="hidden">
-<h3 class="gold">LETA UTHIBITISHO WA 5/0</h3>
-<p>Umesema JIBU LIPO. Sasa athibitishe. Weka Founder Proof. Ukishindwa, wewe ni HACKER.</p>
-<textarea id="proof" rows="3" placeholder="
+
+<!-- HAPA NDIPO PASSWORD IMECHUKUA NAFASI YA 5/0 -->
+<div class="panel" id="loginPanel">
+<h3 class="gold">FOUNDER LOGIN - PASSWORD PEKEE</h3>
+<p>Ingiza Founder Password yako ili uingie. Founder pekee anaijua.</p>
+<input type="password" id="founderPassword" placeholder="Ingiza Founder Password hapa...">
+<button onclick="submitProof()">THIBITISHA - INGIA KAMA FOUNDER</button>
+<div id="challengeResult" class="status">Subiri... Founder pekee anaweza kuingia.</div>
+</div>
+
+<div id="hackerBox" class="panel hacker-box hidden">
+<h2>⛔ HACKER DETECTED</h2>
+<p id="hackerReason" style="font-size:15px;color:#fff">Umezuiliwa.</p>
+<p style="color:#aaa">Mfumo wa @speed_awr360° umekuzuia.</p>
+<button class="secondary" onclick="location.reload()">JARIBU TENA</button>
+</div>
+
+<div id="verifiedBox" class="panel verified-box hidden">
+<h2 style="color:#22ff88">✅ FOUNDER VERIFIED</h2>
+<p style="color:#fff;font-size:15px">Karibu Founder @speed_awr360°</p>
+<p style="color:#aaa">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
+</div>
+
+<div class="panel">
+<h3 class="gold">OFFICIAL FOUNDER VERIFICATION</h3>
+<p>Hakiki inafanya kazi muda wote.</p>
+<div id="founderResult" class="status">Founder authentication: NOT VERIFIED - LOCKED</div>
+</div>
+</section>
+
+<section id="security">
+<h2>SECURITY CONTROL CENTER</h2>
+<div class="panel">
+<h3>Security Rules - Kanuni ya Founder</h3>
+<p>1. Founder anaingia kwa Password yake ya siri pekee.</p>
+<p>2. Asiyejua Password = HACKER, azuiliwe.</p>
+<p>3. Founder pekee ana uwezo wa kuingia.</p>
+<p>4. Saa na Mfumo vinafanya kazi muda wote.</p>
+</div>
+<div class="panel">
+<h3 class="gold">SECURITY ACTIVITY LOG</h3>
+<div id="logs" class="status">System initialized. Waiting for Founder Login...</div>
+</div>
+</section>
+
+<section id="applications">
+<h2>GLOBAL APPLICATION INTEGRATION</h2>
+<div class="grid">
+<div class="app"><div class="emoji">🌐</div><h3>Google Chrome</h3><a href="https://www.google.com/chrome/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">📘</div><h3>Facebook</h3><a href="https://www.facebook.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">💬</div><h3>WhatsApp</h3><a href="https://web.whatsapp.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">🐙</div><h3>GitHub</h3><a href="https://github.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">🪟</div><h3>Microsoft</h3><a href="https://www.microsoft.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">✈️</div><h3>Telegram</h3><a href="https://web.telegram.org/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">📞</div><h3>Skype</h3><a href="https://www.skype.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">📸</div><h3>Instagram</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">🦊</div><h3>Firefox</h3><a href="https://www.mozilla.org/firefox/" target="_blank" rel="noopener">OPEN</a></div>
+<div class="app"><div class="emoji">💻</div><h3>Computer Software</h3><a href="#software">MANAGE</a></div>
+</div>
+</section>
+
+<section id="software">
+<h2>GLOBAL SOFTWARE MANAGEMENT</h2>
+<div class="panel">
+<h3>Technology Integration Center</h3>
+<p>Software Development • Web Applications • Cloud Computing • API Management • Computer Operating Systems • Database Management • Artificial Intelligence • Cybersecurity • Digital Innovation</p>
+</div>
+</section>
+
+<section id="system">
+<h2>SYSTEM INFORMATION</h2>
+<div class="panel">
+<p>System: @speed_awr360°</p>
+<p>Organization: GPMSCTECH</p>
+<p>Founder & CEO: Garaji Joseph Masambu</p>
+<p>Location: Mwanza, Tanzania</p>
+<p>Service: National & International</p>
+<p>Status: <span class="gold">● LIVE - Inafanya kazi muda wote</span></p>
+</div>
+</section>
+</main>
+<footer>
+<img src="logo.png" alt="GPMSCTECH" class="logo-spin" style="width:60px;height:60px">
+<p>PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
+<p>@speed_awr360° OFFICIAL TECHNOLOGY SYSTEM</p>
+<p>Based in Mwanza, Tanzania, Serving the World</p>
+<p>Katika Jina la Yesu Kristo, Amina.</p>
+</footer>
+<script>
+"use strict";
+function updateClock(){
+  const now = new Date();
+  const timeStr = now.toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const dateStr = now.toLocaleDateString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  document.getElementById("liveClock").textContent = "🕒 " + dateStr + " | " + timeStr + " - Mwanza";
+  const card = document.getElementById("clockCard");
+  if(card) card.textContent = timeStr;
+}
+setInterval(updateClock,1000);
+updateClock();
+function logActivity(msg){
+  const logs = document.getElementById("logs");
+  logs.textContent = new Date().toLocaleString() + " — " + msg + "\n" + logs.textContent;
+}
+function showHacker(reason){
+  document.getElementById("loginPanel").classList.add("hidden");
+  document.getElementById("hackerBox").classList.remove("hidden");
+  document.getElementById("verifiedBox").classList.add("hidden");
+  document.getElementById("hackerReason").textContent = reason;
+  document.getElementById("securityState").textContent = "LOCKED - HACKER";
+  logActivity("HACKER BLOCKED: " + reason);
+}
+function showVerified(){
+  document.getElementById("loginPanel").classList.add("hidden");
+  document.getElementById("hackerBox").classList.add("hidden");
+  document.getElementById("verifiedBox").classList.remove("hidden");
+  document.getElementById("securityState").textContent = "VERIFIED";
+  document.getElementById("founderResult").textContent = "✅ FOUNDER VERIFIED. Karibu @speed_awr360°";
+  logActivity("Founder verified.");
+}
+function submitProof(){
+  const proof = document.getElementById("founderPassword").value.trim();
+  const result = document.getElementById("challengeResult");
+  const founderResult = document.getElementById("founderResult");
+  if(!proof){
+    result.textContent = "ACCESS DENIED: Weka Founder Password.";
+    return;
+  }
+  result.textContent = "Inahakikiwa...";
+  founderResult.textContent = "Verifying...";
+  const FOUNDER_PROOF = "GPMSC-FOUNDER-2026";
+  if(proof === FOUNDER_PROOF){
+    result.textContent = "✅ FOUNDER VERIFIED.";
+    showVerified();
+  }else{
+    showHacker("Password si sahihi. Kwa kanuni ya Founder, wewe ni HACKER.");
+    founderResult.textContent = "NOT VERIFIED: Password imeshindwa.";
+  }
+}
+</script>
+</body>
+</html>
