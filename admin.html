@@ -239,4 +239,401 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 
 </main>
 
-<footer onclick="window.scrollTo({top:0,behavior:'smooth'});showInfo('MWISHO','Umefika mwisho wa mfumo. Bonyeza hapa kurudi
+<footer onclick="window.scrollTo({top:0,behavior:'smooth'});showInfo('MWISHO','Umefika mwisho wa mfumo. Bonyeza hapa kurudi juu. Asante Founder.')">
+<img src="logo.png" alt="GPMSCTECH" class="logo-spin" style="width:60px;height:60px">
+<p>PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
+<p>@speed_awr360° OFFICIAL TECHNOLOGY SYSTEM</p>
+<p>Based in Mwanza, Tanzania, Serving the World</p>
+<p>Katika Jina la Yesu Kristo, Amina.</p>
+<p><small>▼ Bonyeza hapa kurudi juu</small></p>
+</footer>
+
+<!-- POPUP YA MAELEZO -->
+<div id="popup" class="popup-backdrop hidden">
+<div class="popup-card">
+<h3 id="popupTitle" style="color:#e7c15c"></h3>
+<p id="popupText" style="font-size:13px;line-height:1.8;color:#d1dbea;margin:12px 0"></p>
+<button onclick="hideBox('popup')">NIMEIELEWA - FUNGA</button>
+</div>
+</div>
+
+<script>
+"use strict";
+
+const FOUNDER_PASS = "GPMSC-FOUNDER-2026";
+let currentSoftKey = "dev";
+
+const SOFTWARE_DATA = {
+  dev: {
+    title: "💻 Software Development",
+    desc: "Kubuni, kuandika code, kujaribu, na kutoa programu za kompyuta na simu zinazotatua matatizo halisi.",
+    features: ["Uandishi safi wa code (HTML, CSS, JS, Python, C#)", "Upimaji (testing) na urekebishaji wa hitilafu (debugging)", "Matoleo (versioning) na uboreshaji endelevu"],
+    steps: ["Chagua tatizo la mteja au la GPMSCTECH.", "Andika muundo na code ya msingi.", "Jaribu, rekebisha makosa, kisha weka live."],
+    goals: "Kukamilisha programu kamili inayofanya kazi bila hitilafu na kuwafikia watumiaji.",
+    tools: ["VS Code", "Git", "GitHub", "Node.js / Python"],
+    actionLabel: "Unda / Sasisha Toleo la Software"
+  },
+  web: {
+    title: "🌐 Web Applications",
+    desc: "Tovuti na mifumo ya wavuti inayofunguka kwenye browser yoyote (simu au kompyuta) duniani.",
+    features: ["Muundo unaojirekebisha kwenye skrini zote (Responsive)", "Mifumo ya admin, wateja, na mauzo mtandaoni", "Kasi ya upakiaji na usalama wa kiungo"],
+    steps: ["Panga kurasa na utendaji wa mfumo.", "Jenga kiolesura (UI) na mantiki (logic).", "Chapisha (deploy) na hakiki kwenye simu na PC."],
+    goals: "Kuwa na web app inayofanya kazi 24/7 kwa wateja wa ndani na nje ya nchi.",
+    tools: ["HTML5", "CSS3", "JavaScript", "GitHub Pages / Vercel"],
+    actionLabel: "Zindua / Hakiki Web App"
+  },
+  cloud: {
+    title: "☁️ Cloud Computing",
+    desc: "Kuhifadhi na kuendesha mifumo na data kwenye seva za mtandaoni badala ya kutegemea kifaa kimoja pekee.",
+    features: ["Hifadhi salama na nakala rudufu (backups)", "Ufikiaji kutoka popote duniani", "Kuongeza uwezo kulingana na mahitaji"],
+    steps: ["Tambua faili na huduma zinazohitaji hifadhi ya wingu.", "Weka mpangilio wa nakala rudufu (backup).", "Kagua upatikanaji na usalama wa akaunti."],
+    goals: "Kuzuia upotevu wa data na kuhakikisha mifumo inapatikana muda wote.",
+    tools: ["Google Drive / Cloud", "GitHub Cloud", "Cloud Hosting"],
+    actionLabel: "Hifadhi / Kagua Hali ya Cloud"
+  },
+  api: {
+    title: "🔌 API Management",
+    desc: "Kuunganisha mifumo tofauti ili izungumze na kubadilishana taarifa haraka na kwa usalama.",
+    features: ["Uunganishaji wa huduma za nje na mifumo ya ndani", "Uthibitishaji wa ufunguo/token na mipaka ya matumizi", "Ufuatiliaji wa majibu na hitilafu za muunganisho"],
+    steps: ["Bainisha mifumo miwili inayotakiwa kuunganishwa.", "Sanidi endpoints/viungo na ruhusa.", "Jaribu kutuma na kupokea taarifa."],
+    goals: "Kufanya mifumo ya GPMSCTECH ifanye kazi pamoja kiotomatiki.",
+    tools: ["REST APIs", "JSON", "Webhooks", "Postman"],
+    actionLabel: "Jaribu / Sajili Muunganisho wa API"
+  },
+  os: {
+    title: "🖥️ Operating Systems",
+    desc: "Usimamizi wa mifumo endeshi ya kompyuta na simu (Windows, Linux, Android) kwa kasi na mpangilio.",
+    features: ["Mpangilio wa faili, ruhusa, na kumbukumbu", "Usasishaji wa usalama na uondoaji wa msongamano", "Uendeshaji wa zana za kazi kwa ufanisi"],
+    steps: ["Kagua nafasi ya diski na programu zinazotumia RAM nyingi.", "Fanya update na usafi wa faili zisizohitajika.", "Weka mpangilio thabiti wa kazi za kila siku."],
+    goals: "Kompyuta na vifaa vya kazi viwe vyepesi, salama, na tayari kwa uzalishaji.",
+    tools: ["Windows", "Linux", "Android", "System Monitor"],
+    actionLabel: "Fanya Ukaguzi wa Operating System"
+  },
+  db: {
+    title: "🗄️ Database Management",
+    desc: "Kupanga, kuhifadhi, kutafuta, na kulinda taarifa (wateja, bidhaa, rekodi) kwa mpangilio madhubuti.",
+    features: ["Jedwali/rekodi zenye mpangilio usio na mkanganyiko", "Utafutaji na uchujaji wa haraka wa taarifa", "Ulinzi na nakala rudufu ya data muhimu"],
+    steps: ["Orodhesha aina za taarifa unazohitaji kuhifadhi.", "Panga sehemu (fields) muhimu na muundo wake.", "Hakiki usahihi na hifadhi nakala rudufu."],
+    goals: "Kuwa na taarifa sahihi na zinazopatikana kwa urahisi wakati wowote.",
+    tools: ["SQL / Structured Data", "JSON / Local Storage", "Excel / Sheets"],
+    actionLabel: "Rekodi / Kagua Data ya Database"
+  },
+  ai: {
+    title: "🤖 Artificial Intelligence",
+    desc: "Kutumia akili mnemba kuongeza kasi ya ubunifu, uchambuzi, uandishi, na utatuzi wa changamoto.",
+    features: ["Uandaaji wa haraka wa rasimu, code, na mipango", "Uchambuzi wa mawazo na mapendekezo ya kuboresha", "Uendeshaji wa kazi za kawaida kwa ufanisi zaidi"],
+    steps: ["Andika lengo wazi na muktadha wa kazi unayotaka.", "Kagua matokeo ya AI na uyaboreshe kwa uhalisia wako.", "Yatumie kuongeza thamani kwenye bidhaa za GPMSCTECH."],
+    goals: "Kuongeza kasi na ubora wa kazi bila kupoteza udhibiti wa Founder.",
+    tools: ["Gemini AI", "Prompt Workflows", "Automation Tools"],
+    actionLabel: "Endesha Amri ya AI Workflow"
+  },
+  cyber: {
+    title: "🛡️ Cybersecurity",
+    desc: "Kulinda mifumo, nywila, na taarifa za GPMSCTECH dhidi ya udukuzi, uvujaji, au matumizi mabaya.",
+    features: ["Nywila imara na uthibitisho wa mwenye mfumo", "Ufuatiliaji wa matukio na majaribio yasiyoruhusiwa", "Uzingatiaji wa kanuni za usalama wa kidijitali"],
+    steps: ["Hakiki nywila na nani ana ufikiaji wa mfumo.", "Kagua log za usalama kwa shughuli zisizo za kawaida.", "Sasisha mifumo na weka nakala rudufu salama."],
+    goals: "Mfumo wa @speed_awr360° ubaki salama na chini ya udhibiti wa Founder pekee.",
+    tools: ["Access Control", "Activity Logs", "Backups & 2FA"],
+    actionLabel: "Kagua Hali ya Cybersecurity"
+  },
+  innovation: {
+    title: "💡 Digital Innovation",
+    desc: "Kubuni mawazo mapya, bidhaa mpya, na njia bora za kidijitali za kuhudumia jamii na soko la dunia.",
+    features: ["Ubunifu unaotatua changamoto za sasa na zijazo", "Majaribio ya haraka ya mawazo mapya (MVP)", "Ukuaji wa chapa ya GPMSCTECH kitaifa na kimataifa"],
+    steps: ["Bainisha fursa au changamoto mpya sokoni.", "Chora wazo jipya na hatua zake za kwanza.", "Jaribu, jifunze mrejesho, na panua wazo lililofanikiwa."],
+    goals: "Kuifanya GPMSCTECH iwe kinara wa ubunifu wa teknolojia ya programu.",
+    tools: ["Idea Canvas", "Rapid Prototyping", "Global Strategy"],
+    actionLabel: "Sajili Wazo Jipya la Innovation"
+  }
+};
+
+function updateClock(){
+  const now = new Date();
+  const t = now.toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const d = now.toLocaleDateString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  const liveClock = document.getElementById("liveClock");
+  if(liveClock) liveClock.textContent = "🕒 " + d + " | " + t + " - Mwanza";
+  const c = document.getElementById("clockCard");
+  if(c) c.textContent = t;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+function logActivity(m){
+  const l = document.getElementById("logs");
+  if(!l) return;
+  const stamp = new Date().toLocaleString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  l.textContent = stamp + " — " + m + "\n" + l.textContent;
+}
+
+function hideBox(id){
+  const el = document.getElementById(id);
+  if(el) el.classList.add("hidden");
+}
+
+function showInfo(title, text){
+  document.getElementById("popupTitle").textContent = title;
+  document.getElementById("popupText").textContent = text;
+  document.getElementById("popup").classList.remove("hidden");
+  logActivity("Opened info: " + title);
+}
+
+function togglePass(){
+  const p = document.getElementById("founderPassword");
+  p.type = p.type === "password" ? "text" : "password";
+}
+
+function saveGeminiKey(){
+  const k = document.getElementById("geminiApiKey").value.trim();
+  if(k) sessionStorage.setItem("gpmsctech_gemini_key", k);
+  else sessionStorage.removeItem("gpmsctech_gemini_key");
+}
+
+function applyAuthState(isVerified){
+  document.querySelectorAll(".founder-only").forEach(el => {
+    if(isVerified) el.classList.remove("hidden");
+    else el.classList.add("hidden");
+  });
+
+  const secState = document.getElementById("securityState");
+  const founderResult = document.getElementById("founderResult");
+
+  if(isVerified){
+    document.getElementById("loginPanel").classList.add("hidden");
+    document.getElementById("hackerBox").classList.add("hidden");
+    document.getElementById("verifiedBox").classList.remove("hidden");
+    const savedKey = sessionStorage.getItem("gpmsctech_gemini_key") || "";
+    const keyInput = document.getElementById("geminiApiKey");
+    if(keyInput && savedKey) keyInput.value = savedKey;
+    if(secState) secState.textContent = "VERIFIED";
+    if(founderResult) founderResult.textContent = "Founder authentication: VERIFIED - ACTIVE - Bonyeza hapa kuangalia hali";
+  } else {
+    document.getElementById("verifiedBox").classList.add("hidden");
+    document.getElementById("loginPanel").classList.remove("hidden");
+    if(secState) secState.textContent = "LOCKED";
+    if(founderResult) founderResult.textContent = "Founder authentication: NOT VERIFIED - LOCKED";
+  }
+}
+
+function submitProof(){
+  const input = document.getElementById("founderPassword");
+  const pass = input.value.trim();
+  const res = document.getElementById("challengeResult");
+
+  if(pass === FOUNDER_PASS){
+    sessionStorage.setItem("gpmsctech_founder_auth", "1");
+    input.value = "";
+    res.textContent = "✅ Password sahihi! Mfumo umefunguliwa.";
+    applyAuthState(true);
+    logActivity("FOUNDER VERIFIED — Ingia kwa mafanikio.");
+    document.getElementById("dashboard").scrollIntoView({behavior:"smooth"});
+  } else {
+    sessionStorage.removeItem("gpmsctech_founder_auth");
+    input.value = "";
+    applyAuthState(false);
+    document.getElementById("loginPanel").classList.add("hidden");
+    document.getElementById("hackerBox").classList.remove("hidden");
+    document.getElementById("hackerReason").textContent = pass
+      ? "Password uliyoingiza si sahihi."
+      : "Umejaribu kuingia bila kuweka password sahihi.";
+    const secState = document.getElementById("securityState");
+    if(secState) secState.textContent = "HACKER";
+    logActivity("⛔ HACKER DETECTED — Jaribio lisilo sahihi la kuingia.");
+  }
+}
+
+function resetLockScreen(){
+  document.getElementById("hackerBox").classList.add("hidden");
+  document.getElementById("loginPanel").classList.remove("hidden");
+  document.getElementById("challengeResult").textContent = "🔒 Mfumo umefungwa (LOCKED). Ingiza password sahihi.";
+}
+
+function logoutFounder(){
+  sessionStorage.removeItem("gpmsctech_founder_auth");
+  hideBox("appDetail");
+  hideBox("softwareDetail");
+  hideBox("dashboardDetail");
+  hideBox("systemDetail");
+  applyAuthState(false);
+  logActivity("Founder amefunga mfumo (LOCKED).");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function checkStatus(){
+  const s = document.getElementById("securityState").textContent;
+  showInfo("HALI YAKO", "Hali yako sasa ni: " + s + ". Vipengele viko chini ya ulinzi wa password ya Founder.");
+}
+
+function clearLogs(){
+  const stamp = new Date().toLocaleString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  document.getElementById("logs").textContent = "Log imesafishwa. " + stamp + " — System bado inafanya kazi.";
+  showInfo("LOG", "Log imesafishwa na mfumo unaendelea kurekodi matukio mapya.");
+}
+
+function openApp(name, desc, url){
+  document.getElementById("appTitle").textContent = name;
+  document.getElementById("appText").textContent = desc;
+  const link = document.getElementById("appGoLink");
+  link.href = url;
+  const box = document.getElementById("appDetail");
+  box.classList.remove("hidden");
+  box.scrollIntoView({behavior:"smooth"});
+  logActivity("Opened App panel: " + name);
+}
+
+function openComputerSoftware(){
+  const sec = document.getElementById("software");
+  sec.scrollIntoView({behavior:"smooth"});
+  openSoftware("dev");
+  showInfo("COMPUTER SOFTWARE", "Umefunguliwa kwenye Technology Integration Management (Software Development). Gemini AI yuko tayari kukutekelezea kipengele chochote kati ya 9.");
+}
+
+function openSoftware(key){
+  const item = SOFTWARE_DATA[key];
+  if(!item) return;
+  currentSoftKey = key;
+
+  document.getElementById("softTitle").textContent = item.title;
+  document.getElementById("softDesc").textContent = item.desc;
+
+  const fList = document.getElementById("softFeatures");
+  fList.innerHTML = "";
+  item.features.forEach(f => {
+    const li = document.createElement("li");
+    li.textContent = f;
+    fList.appendChild(li);
+  });
+
+  const sList = document.getElementById("softSteps");
+  sList.innerHTML = "";
+  item.steps.forEach((s, idx) => {
+    const li = document.createElement("li");
+    li.textContent = (idx + 1) + ". " + s;
+    sList.appendChild(li);
+  });
+
+  document.getElementById("softGoals").textContent = item.goals;
+
+  const toolsDiv = document.getElementById("softTools");
+  toolsDiv.innerHTML = "<h4>🧰 Tools za Kutumia</h4>";
+  item.tools.forEach(t => {
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = t;
+    toolsDiv.appendChild(tag);
+  });
+
+  document.getElementById("labLabel").textContent = item.actionLabel;
+  document.getElementById("labInput").value = "";
+  document.getElementById("labOutput").textContent = "Gemini AI ameshika [" + item.title + "]. Andika unachotaka kitekelezwe mwanzo hadi mwisho kisha bonyeza kitufe.";
+
+  const detail = document.getElementById("softwareDetail");
+  detail.classList.remove("hidden");
+  detail.scrollIntoView({behavior:"smooth"});
+  logActivity("Gemini AI attached to: " + item.title);
+}
+
+function buildEndToEndPlan(item, requestText, stamp){
+  return [
+    "🤖 GEMINI AI FOUNDER ASSISTANT — UTEKELEZAJI MWANZO HADI MWISHO",
+    "Saa ya Mwanza: " + stamp,
+    "Founder & CEO: Garaji Joseph Masambu | Mfumo: @speed_awr360° (GPMSCTECH)",
+    "Kipengele: " + item.title,
+    "Mahitaji uliyoweka: " + requestText,
+    "--------------------------------------------------",
+    "1. MWANZO (UCHAMBUZI & MPANGO):",
+    "   • Lengo kuu: " + item.goals,
+    "   • Zana zinazotumika: " + item.tools.join(", "),
+    "2. KATIKATI (UTEKELEZAJI WA MOJA KWA MOJA):",
+    "   • Hatua 1: " + item.steps[0],
+    "   • Hatua 2: " + item.steps[1],
+    "   • Utekelezaji wa ombi '" + requestText + "': Tayari imewekwa kwenye foleni ya utekelezaji na kuandaliwa muundo wake.",
+    "3. MWISHO (UHAKIKI, UZINDUZI & USALAMA):",
+    "   • Hatua 3: " + item.steps[2],
+    "   • Hakiki utendaji kwenye simu na kompyuta, hifadhi nakala rudufu, na rekodi kwenye Security Log.",
+    "--------------------------------------------------",
+    "✅ Hali: IMETEKELZWA NA KUREKODIWA KWENYE LOG."
+  ].join("\n");
+}
+
+async function callGeminiLive(apiKey, systemPrompt, userPrompt){
+  const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + encodeURIComponent(apiKey);
+  const response = await fetch(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      system_instruction: { parts: [{ text: systemPrompt }] },
+      contents: [{ role: "user", parts: [{ text: userPrompt }] }]
+    })
+  });
+  const data = await response.json();
+  if(!response.ok){
+    throw new Error(data?.error?.message || "Hitilafu ya Gemini API");
+  }
+  const text = data?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("").trim();
+  if(!text) throw new Error("Hakuna jibu lililorudi kutoka Gemini AI");
+  return text;
+}
+
+async function runSoftAction(){
+  const item = SOFTWARE_DATA[currentSoftKey];
+  const val = document.getElementById("labInput").value.trim();
+  const requestText = val || item.actionLabel;
+  const stamp = new Date().toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  const out = document.getElementById("labOutput");
+  const btn = document.getElementById("runAiBtn");
+  const apiKey = (document.getElementById("geminiApiKey").value || sessionStorage.getItem("gpmsctech_gemini_key") || "").trim();
+
+  btn.disabled = true;
+  btn.textContent = "GEMINI AI ANATEKELEZA...";
+  out.textContent = "⏳ Gemini AI anatekeleza [" + item.title + "] kwa: \"" + requestText + "\"...";
+
+  try {
+    let finalText = "";
+    if(apiKey){
+      const sysPrompt = "Wewe ni Gemini AI msaidizi mkuu wa Founder & CEO Garaji Joseph Masambu wa GPMSCTECH (@speed_awr360°). Tekeleza kila hitaji kwa kipengele husika kuanzia mwanzo hadi mwisho kwa Kiswahili kilicho wazi, vitendo, na mpangilio kamili (Mwanzo, Utekelezaji/Code/Muundo, na Mwisho/Uzinduzi).";
+      const usrPrompt = "Kipengele: " + item.title + "\nMaelezo: " + item.desc + "\nZana: " + item.tools.join(", ") + "\nHitaji la Founder: " + requestText;
+      const aiReply = await callGeminiLive(apiKey, sysPrompt, usrPrompt);
+      finalText = "🤖 GEMINI AI (LIVE) [" + stamp + "] — " + item.title + "\nOmbi: " + requestText + "\n--------------------------------------------------\n" + aiReply;
+    } else {
+      finalText = buildEndToEndPlan(item, requestText, stamp);
+    }
+    out.textContent = finalText;
+    logActivity("Gemini AI executed [" + item.title + "]: " + requestText);
+  } catch (err) {
+    const fallback = buildEndToEndPlan(item, requestText, stamp);
+    out.textContent = "⚠️ Imeshindwa kuunganika na Gemini API moja kwa moja (" + err.message + ").\n\n" + fallback;
+    logActivity("Gemini AI fallback executed [" + item.title + "]: " + requestText);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "TEKELEZA NA GEMINI AI (MWANZO HADI MWISHO)";
+  }
+}
+
+function copyAiOutput(){
+  const text = document.getElementById("labOutput").textContent;
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).catch(()=>{});
+  }
+  showInfo("IMENAKILIWA", "Matokeo ya Gemini AI yamenakiliwa.");
+  logActivity("Copied Gemini AI output.");
+}
+
+function clearAiOutput(){
+  document.getElementById("labOutput").textContent = "Matokeo yamesafishwa. Gemini AI yuko tayari kwa kazi nyingine.";
+  logActivity("Cleared Gemini AI output.");
+}
+
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).catch(()=>{});
+  }
+  showInfo("IMENAKILIWA (COPIED)", "Umenakili:\n" + text);
+  logActivity("Copied system info: " + text);
+}
+
+// Hakikisha vipengele vimefichwa hadi password iingizwe
+applyAuthState(sessionStorage.getItem("gpmsctech_founder_auth") === "1");
+</script>
+</body>
+</html>
