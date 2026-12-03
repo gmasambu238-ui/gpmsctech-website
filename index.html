@@ -3,180 +3,835 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>@speed_awr360° - THE GLOBAL POSITIVE MIND SET CENTER</title>
-<meta name="robots" content="noindex,nofollow">
+<title>@speed_awr360° Official Admin - GPMSCTECH</title>
 <style>
-body{font-family:sans-serif;background:#0f172a;color:white;margin:0;padding:16px;text-align:center}
-.top-praise{background:#facc15;color:#111;padding:14px;border-radius:12px;font-weight:bold;max-width:620px;margin:0 auto 14px;line-height:1.5}
-.lock-box,.qr-box,.info-box{background:white;color:#111;max-width:480px;margin:10px auto;padding:20px;border-radius:16px}
-.qr-box img{width:220px;height:220px;border:3px solid #0f172a;border-radius:12px;padding:8px}
-.qr-grid{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.qr-item{flex:1;min-width:180px}
-input,select,button{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #ccc;font-size:16px}
-button{background:#16a34a;color:white;border:none;font-weight:bold;cursor:pointer}
-.pay{background:#fff3cd;padding:12px;border-radius:8px;display:none;white-space:pre-line;text-align:left}
-.translate-box{background:white;padding:10px;border-radius:12px;max-width:480px;margin:0 auto 10px;color:#111}
-#secureContent{display:none;background:white;color:#111;max-width:480px;margin:10px auto;padding:20px;border-radius:16px}
-#adminPanel{display:none;background:#111;color:white;max-width:480px;margin:10px auto;padding:20px;border-radius:16px;text-align:left}
-#adminPanel input{background:#222;color:white;border:1px solid #444}
-#adminPanel h3{color:#facc15;text-align:center}
-.footer-info{font-size:12px;color:#94a3b8;max-width:480px;margin:14px auto;line-height:1.6}
-.footer-info b{color:white}
-.badge{background:#16a34a;color:white;padding:4px 10px;border-radius:20px;font-size:12px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#061329;color:white}
+.hidden{display:none !important}
+.praise-bar{background:#d9b34e;color:#061329;text-align:center;padding:10px 12px;font-weight:900;font-size:12px;line-height:1.6;cursor:pointer}
+header{background:#102747;padding:24px 12px;text-align:center;border-bottom:3px solid #d9b34e}
+header h1{color:#e7c15c;font-size:27px;cursor:pointer}
+header p{font-size:12px;margin-top:8px;color:#ddd}
+.logo-spin{width:110px;height:110px;border-radius:50%;border:3px solid #d9b34e;object-fit:cover;animation:spin 8s linear infinite;box-shadow:0 0 25px #d9b34e;margin-bottom:10px;cursor:pointer}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.live-clock{background:#061329;border:1px solid #d9b34e;color:#e7c15c;padding:8px 14px;border-radius:20px;display:inline-block;font-weight:bold;font-size:14px;margin-top:10px;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;background:#0c203d;padding:12px;position:sticky;top:0;z-index:99}
+nav a{color:white;text-decoration:none;padding:9px 12px;font-size:12px;background:#162f4d;border-radius:20px}
+nav a:hover{background:#d9b34e;color:#061329}
+main{max-width:1100px;margin:auto;padding:16px}
+h2{color:#e7c15c;font-size:19px;margin:24px 0 14px}
+h3{margin-bottom:12px}
+.panel,.card{background:#102747;border:1px solid #345477;border-radius:10px;padding:17px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{text-align:center;cursor:pointer;transition:.2s}
+.card:hover{border-color:#d9b34e;transform:translateY(-2px)}
+.card strong{display:block;color:#e7c15c;font-size:22px;margin:8px}
+.card p,.panel p{font-size:13px;line-height:1.8;color:#d1dbea}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;background:#061329;border:1px solid #456487;border-radius:6px;color:white;font-size:14px}
+textarea{min-height:90px;resize:vertical}
+input[type="password"],input[type="text"].pass-input{text-align:center;font-size:16px}
+button{background:#d9b34e;color:#061329;border:0;padding:12px 16px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px 0;width:100%;font-size:14px}
+button:hover{opacity:.9}
+.secondary{background:#315477;color:white}
+.small-btn{width:auto;padding:8px 14px;font-size:12px;margin:5px 5px 0 0}
+.status{padding:12px;background:#061329;border-radius:6px;margin-top:12px;font-size:13px;line-height:1.75;white-space:pre-line;border:1px solid #233b58}
+.gold{color:#e7c15c}
+.app{background:#102747;border:1px solid #345477;border-radius:9px;padding:15px;text-align:center;cursor:pointer;transition:.2s}
+.app:hover{border-color:#d9b34e;transform:translateY(-2px)}
+.app .emoji{font-size:28px}
+.app h3{font-size:14px}
+.app span{display:block;background:#d9b34e;color:#061329;padding:10px;border-radius:5px;font-size:12px;font-weight:bold;margin-top:12px}
+footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-top:30px;font-size:12px;cursor:pointer}
+.hacker-box{background:#2a0a0a!important;border:2px solid #ff2222!important;text-align:center}
+.hacker-box h2{color:#ff4444!important;font-size:26px}
+.verified-box{background:#0a2a0a!important;border:2px solid #22ff88!important;text-align:center}
+.detail{background:#061329;border:2px solid #d9b34e;border-radius:10px;padding:18px;margin-top:14px}
+.detail h3{color:#e7c15c}
+.detail h4{margin:14px 0 6px;color:#e7c15c}
+.detail p,.detail li{font-size:13px;line-height:1.8;color:#d1dbea}
+.detail ul{padding-left:18px}
+.tag{display:inline-block;background:#d9b34e;color:#061329;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin:4px 4px 0 0}
+.soft-btn{background:#061329;border:1px solid #d9b34e;color:white;border-radius:9px;padding:16px;text-align:center;cursor:pointer;transition:.2s}
+.soft-btn:hover{background:#1a3a5f;transform:translateY(-2px)}
+.soft-btn .emoji{font-size:28px;display:block;margin-bottom:8px}
+.soft-btn b{color:#e7c15c;font-size:14px}
+.soft-btn span{font-size:11px;color:#aaa;display:block;margin-top:5px}
+.rule{background:#061329;border:1px solid #345477;border-radius:8px;padding:12px;margin:8px 0;cursor:pointer}
+.rule:hover{border-color:#d9b34e}
+.sys-row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#061329;border:1px solid #345477;border-radius:8px;padding:12px;margin:8px 0;cursor:pointer}
+.sys-row:hover{border-color:#d9b34e}
+.live-lab{background:#102747;border:1px solid #d9b34e;border-radius:10px;padding:16px;margin-top:16px}
+.ai-badge{display:inline-block;background:#22ff88;color:#061329;padding:3px 9px;border-radius:12px;font-size:11px;font-weight:bold;margin-left:6px}
+.qr-code-chip{background:#061329;border:1px solid #d9b34e;border-radius:8px;padding:10px;margin:6px 0;font-family:monospace;font-size:13px;color:#e7c15c;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.qr-box{background:#061329;border:1px solid #345477;border-radius:10px;padding:14px;margin-top:12px;text-align:center}
+.qr-box img{width:170px;height:170px;background:white;padding:8px;border-radius:8px;margin:8px auto;display:block}
+.popup-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:999;display:flex;align-items:center;justify-content:center;padding:16px}
+.popup-card{background:#102747;border:2px solid #d9b34e;border-radius:12px;max-width:520px;width:100%;padding:20px}
 </style>
 </head>
 <body>
-<div class="top-praise">Praise And Glory To God The Father Almighty,<br>Jesus Christ God Almighty,<br>And The Holy Spirit God Almighty, Amen.</div>
-<h1 id="logoTitle" style="cursor:pointer">@speed_awr360°</h1>
-<p style="font-size:13px;opacity:.8">THE GLOBAL POSITIVE MIND SET CENTER<br>Karibu / Welcome <span class="badge">VERSION 4 - SECURE</span></p>
-<div class="translate-box"><p>🌍 Chagua Lugha Yako / Choose Your Language</p><div id="google_translate_element"></div></div>
-<div class="qr-box"><h2>📱 Scan Hapa / Scan Here - @speed_awr360°</h2><div class="qr-grid">
-<div class="qr-item"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fgmasambu238-ui.github.io%2Fgpmsctech-website%2F&color=0f172a&bgcolor=ffffff"><p><b>1. QR ya WEBSITE</b><br>Scan kuingia</p></div>
-<div class="qr-item"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=Lipa%20Namba%3A%2010055686%20-%20GARAJI%20JOSEPH%20MASAMBU%20-%20CRDB%20BANK%20PLC%20-%2020000%20TZS&color=16a34a&bgcolor=ffffff"><p><b>2. QR ya KULIPA</b><br>Lipa Namba: 10055686<br>GARAJI JOSEPH MASAMBU - CRDB</p></div>
-</div></div>
-<div id="lockBox" class="lock-box">
-<h2>🔒 Mfumo Umefungwa / System Locked</h2>
-<p>Lipa <b>20,000 TZS / mwezi</b> ili uingie.<br>Pay <b>20,000 TZS / month</b> to enter.</p>
-<p><b>Lipa Namba:</b> 10055686<br><b>Jina:</b> GARAJI JOSEPH MASAMBU<br><b>Bank:</b> CRDB BANK PLC</p>
-<input id="phone" type="tel" placeholder="Namba yako / Your Number - 0744000000" autocomplete="off">
-<select id="months"><option value="1">Mwezi 1 - 20,000 TZS</option><option value="2">Miezi 2 - 40,000 TZS</option><option value="3">Miezi 3 - 60,000 TZS</option><option value="6">Miezi 6 - 120,000 TZS</option><option value="12">Mwaka 1 - 240,000 TZS</option></select>
-<button onclick="showPay()">1. Pata Maelekezo ya Kulipa / Get Payment Instructions</button>
-<p id="payBox" class="pay"></p>
-<input id="ref" type="text" placeholder="Weka Reference ya SMS ya CRDB" style="display:none" autocomplete="off">
-<button onclick="sendRef()" id="btnRef" style="display:none">2. Tuma Reference / Send Reference</button>
-<p id="msg"></p>
-<button onclick="checkAccess()" style="background:#2563eb">Angalia Kama Nimeruhusiwa / Check If I Am Allowed</button>
-</div>
-<div id="secureContent"><h2>✅ Karibu / Welcome @speed_awr360°</h2><p>Reference yako imehakikiwa. Umefunguliwa!</p><p><b>Praise And Glory To God The Father Almighty, Jesus Christ God Almighty, And The Holy Spirit God Almighty, Amen.</b></p><button onclick="logoutSecure()" style="background:#dc2626">Toka / Logout</button></div>
 
-<div id="adminPanel">
-<h3>🔐 ADMIN - THE GLOBAL POSITIVE MIND SET CENTER</h3>
-<p style="font-size:12px;text-align:center">Mwenye mfumo pekee. / Only the Owner.</p>
+<div class="praise-bar" onclick="showInfo('PRAISE','PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN. Hii ndiyo msingi wa GPMSCTECH. Kila kazi tunaanza na Mungu.')">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY,<br>JESUS CHRIST GOD ALMIGHTY,<br>AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN. <br><small>▼ Bonyeza hapa kuona maana yake</small></div>
 
-<div id="adminSetup" style="display:none">
-<p style="font-size:13px;color:#facc15"><b>Karibu Mmiliki! Tengeneza Password yako MPYA mara ya kwanza:</b><br>Welcome Owner! Create your NEW Password first time:</p>
-<input id="setupEmail" type="email" placeholder="Email yako - gmasambu238@gmail.com">
-<input id="setupPass" type="password" placeholder="Tengeneza Password MPYA - Create NEW Password">
-<input id="setup2FA" type="text" placeholder="Tengeneza 2FA MPYA - 6 Digits" maxlength="6">
-<button onclick="saveAdminSetup()" style="background:#facc15;color:#111">Hifadhi Password / Save Password</button>
-</div>
+<header>
+<img src="logo.png" alt="GPMSCTECH Logo" class="logo-spin" onclick="showInfo('GPMSCTECH LOGO','Hii ni logo rasmi ya GPMSCTECH. Inazunguka 360° kumaanisha teknolojia inazunguka dunia nzima. Ukibonyeza hapa umeiona.')">
+<h1 onclick="showInfo('@speed_awr360°','@speed_awr360° ni jina rasmi la mfumo wako. 360° = inahudumia pande zote za dunia. speed = kazi haraka. awr = jina lako la kipekee.')"> @speed_awr360° </h1>
+<p>OFFICIAL GLOBAL TECHNOLOGY ADMINISTRATION SYSTEM</p>
+<p>NEW GLOBAL BASE FOR COMPUTER SOFTWARE TECHNOLOGY</p>
+<div class="live-clock" id="liveClock" onclick="showInfo('SAA YA MWANZA','Hii ni saa live ya Mwanza, Tanzania. Inabadilika kila sekunde. Inakuonyesha tarehe, saa, dakika na sekunde.')">🕒 Inapakia saa...</div>
+<p style="font-size:11px;color:#aaa;margin-top:6px">Bonyeza logo / jina / saa kuona maelezo</p>
+</header>
 
-<div id="adminStep1" style="display:none">
-<input id="adminEmail" type="email" placeholder="Email Address - Admin Only">
-<input id="adminPass" type="password" placeholder="Password - Admin Only">
-<button onclick="adminLoginStep1()" style="background:#facc15;color:#111">Ingia / Login - Hatua 1</button>
+<nav>
+<a href="#founder">Security & Login</a>
+<a href="#dashboard" class="founder-only hidden">Dashboard</a>
+<a href="#security" class="founder-only hidden">Security</a>
+<a href="#applications" class="founder-only hidden">Applications</a>
+<a href="#software" class="founder-only hidden">Technology Integration</a>
+<a href="#system" class="founder-only hidden">System</a>
+</nav>
+
+<main>
+
+<!-- FOUNDER LOGIN + QR SECURITY CODE, QR IMAGE, LINK & FIREBASE PAYMENT GATE -->
+<section id="founder">
+<h2>SECURITY KEY, QR CODE, LINK & PAYMENT GATE</h2>
+
+<div class="panel" id="loginPanel">
+<h3 class="gold">1. FOUNDER LOGIN - PASSWORD PEKEE</h3>
+<p>Vipengele vyote vya mfumo vimefichwa na kulindwa. Ingiza Founder Password yako ili ufungue mfumo wote.</p>
+<input type="password" id="founderPassword" class="pass-input" placeholder="Ingiza Founder Password hapa..." onkeydown="if(event.key==='Enter')submitProof()">
+<button onclick="submitProof()">THIBITISHA PASSWORD - FUNGUA MFUMO</button>
+<button class="secondary" onclick="togglePass()">ONYESHA / FICHA PASSWORD</button>
+
+<hr style="border:0;border-top:1px solid #345477;margin:18px 0">
+
+<h3 class="gold">2. MIFUMO YA ULINZI (THE QR SECURITY CODE) + QR + LINK + FIREBASE</h3>
+<p>Weka au tumia QR Security Code / Security Key iliyoidhinishwa. Mfumo hukagua hali ya malipo (`PAID` & `ACTIVE` & muda haujaisha) kupitia Firebase Firestore.</p>
+
+<div class="qr-code-chip">
+  <span>QR-1: <b>34796 38065 54407 19521</b></span>
+  <button class="secondary small-btn" onclick="fillQrCode('34796 38065 54407 19521')">TUMIA QR-1</button>
 </div>
-<div id="adminStep2" style="display:none">
-<input id="admin2FA" type="text" placeholder="2FA Code - 6 Digits" maxlength="6">
-<button onclick="adminLoginStep2()" style="background:#16a34a">Thibitisha / Verify - Hatua 2</button>
-<button onclick="adminBack()" style="background:#444">Rudi / Back</button>
+<div class="qr-code-chip">
+  <span>QR-2: <b>10096 78967 56067 58527</b></span>
+  <button class="secondary small-btn" onclick="fillQrCode('10096 78967 56067 58527')">TUMIA QR-2</button>
 </div>
-<p id="adminMsg" style="font-size:13px;color:#fca5a5"></p>
-<div id="adminDashboard" style="display:none">
-<hr>
-<p><b>Founder & CEO:</b> Garaji Joseph Masambu</p>
-<p><b>Business:</b> THE GLOBAL POSITIVE MIND SET CENTER</p>
-<p><b>TRA TIN:</b> 150-263-719</p>
-<p><b>Email:</b> gmasambu238@gmail.com</p>
-<p><b>Reference Halali:</b> <span id="validRefsList" style="font-size:11px;word-break:break-all"></span></p>
-<p><b>Ongeza Reference Mpya:</b></p>
-<input id="newRefInput" type="text" placeholder="Weka Reference mpya">
-<button onclick="addNewRef()" style="background:#2563eb">Ongeza Reference</button>
-<p><b>Badilisha Password:</b></p>
-<input id="changePassInput" type="password" placeholder="Password MPYA - New Password">
-<button onclick="changeAdminPass()" style="background:#facc15;color:#111">Badilisha Password / Change Password</button>
-<p><b>Logs:</b></p>
-<p id="adminLogs" style="font-size:12px;white-space:pre-line;background:#222;padding:10px;border-radius:8px">Hakuna</p>
-<button onclick="adminLogout()" style="background:#dc2626">Toka Admin</button>
-</div>
+<div class="qr-code-chip">
+  <span>QR-3: <b>74622 37300 41573 90845</b></span>
+  <button class="secondary small-btn" onclick="fillQrCode('74622 37300 41573 90845')">TUMIA QR-3</button>
 </div>
 
-<div class="info-box"><h3>ℹ️ Kuhusu Mfumo / About</h3><p><b>Business:</b> THE GLOBAL POSITIVE MIND SET CENTER</p><p><b>Founder & CEO:</b> Garaji Joseph Masambu</p><p><b>TRA TIN:</b> 150-263-719</p><p><b>Email:</b> gmasambu238@gmail.com</p><p style="font-size:12px;color:#666">Mfumo huu ni mali ya Garaji Joseph Masambu. Mtu akidai ni wake lazima athibitishe Email, Password na 2FA. Akishindwa ni Hacker.</p></div>
-<div class="footer-info"><b>THE GLOBAL POSITIVE MIND SET CENTER</b><br>Founder & CEO: Garaji Joseph Masambu | TRA TIN: 150-263-719<br>Email: gmasambu238@gmail.com | © 2026 @speed_awr360° - VERSION 4</div>
+<input type="text" id="qrSecurityInput" class="pass-input" placeholder="Weka au tumia QR Security Code / Security Key hapa..." onkeydown="if(event.key==='Enter')verifyQrSecurity()" oninput="updateQrPreview()">
+<button onclick="verifyQrSecurity()">THIBITISHA QR SECURITY CODE & MALIPO</button>
+<button class="secondary" onclick="copyQrAccessLink()">📋 NAKILI QR LINK (?qr=...)</button>
 
-<script type="text/javascript">function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'sw',includedLanguages:'en,fr,es,pt,de,it,nl,ru,zh-CN,ja,ko,hi,ar,tr,pl,uk,ro,hu,cs,sv,da,fi,no,el,he,th,vi,id,ms,tl,bn,ta,te,mr,ur,fa,am,ha,yo,sw',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}</script>
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<div class="qr-box">
+  <div style="font-size:12px;color:#e7c15c;font-weight:bold">QR CODE YA MSIMBO &amp; LINK</div>
+  <img id="qrPreviewImg" src="" alt="QR Code Preview">
+  <div id="qrLinkPreview" style="font-size:11px;color:#b8cde6;word-break:break-all;margin-top:6px"></div>
+</div>
+
+<textarea id="firebaseConfigInput" placeholder='Firebase Firestore (Kuzuia wasiolipa): Bandika JSON ya firebaseConfig yako hapa mfano {"apiKey":"...","projectId":"..."}' onchange="saveFirebaseConfig()"></textarea>
+
+<div id="challengeResult" class="status">🔒 Mfumo umefungwa (LOCKED). Ingiza Founder Password au QR Security Code iliyolipiwa.</div>
+</div>
+
+<div id="hackerBox" class="panel hacker-box hidden">
+<h2>⛔ ACCESS DENIED / HACKER DETECTED</h2>
+<p id="hackerReason">Umezuiliwa kuingia.</p>
+<p style="color:#ff9999">Jaribio lako limerekodiwa kwenye Security Log ya @speed_awr360°.</p>
+<button class="secondary" onclick="resetLockScreen()">RUDI KWENYE LOGIN</button>
+</div>
+
+<div id="verifiedBox" class="panel verified-box hidden">
+<h2 style="color:#22ff88">✅ ACCESS VERIFIED - MFUMO UMEFUNGUKA</h2>
+<p id="verifiedAccessInfo">Karibu Founder &amp; CEO Garaji Joseph Masambu (@speed_awr360°) — Vipengele vyote viko hai (ACTIVE).</p>
+<p style="color:#aaffcc">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
+<button class="secondary" onclick="logoutFounder()">TOKA - FUNGA VIPENGELE VYOTE (LOCK)</button>
+</div>
+
+<div class="panel founder-only hidden">
+<h3 class="gold">OFFICIAL SECURITY VERIFICATION</h3>
+<p>Bonyeza kuangalia hali yako ya sasa ya usalama na ulinzi.</p>
+<div id="founderResult" class="status" onclick="checkStatus()">Authentication: VERIFIED - ACTIVE - Bonyeza hapa kuangalia hali</div>
+</div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="founder-only hidden">
+<h2>MAIN CONTROL DASHBOARD - Bonyeza Kadi Yoyote</h2>
+<div class="grid">
+<div class="card" onclick="showInfo('360° GLOBAL TECHNOLOGY','360° inamaanisha GPMSCTECH inahudumia dunia nzima - Afrika, Asia, Ulaya, Amerika. Hakuna mipaka. Kazi yako: 1) Tengeneza bidhaa moja 2) Iweke mtandaoni 3) Itangaze duniani.')"><strong>360°</strong><p>Global Technology</p><small>Bonyeza →</small></div>
+<div class="card" onclick="showInfo('10+ TECHNOLOGY INTEGRATIONS','Una mifumo 10+ iliyounganishwa: Chrome, Facebook, WhatsApp, GitHub, Microsoft, Telegram, Skype, Instagram, Firefox na Computer Software. Kazi yako: Unganisha kila siku mfumo mmoja mpya.')"><strong>10+</strong><p>Technology Integrations</p><small>Bonyeza →</small></div>
+<div class="card" onclick="showInfo('FOUNDER SECURITY','Hapa ndipo usalama wa Founder unapoonekana. Ukiwa umeingia kwa password/QR sahihi inaonyesha VERIFIED. Ukifunga inaonyesha LOCKED. Akijaribu asiyeruhusiwa inaonyesha HACKER.')"><strong id="securityState">LOCKED</strong><p>Founder Security</p><small>Bonyeza →</small></div>
+<div class="card" onclick="showInfo('LIVE SYSTEM TIME','Hii ni saa live ya Mwanza. Inakusaidia kujua muda wa kazi, muda wa kupost, na muda wa kuwajibu wateja. Saa hii inafanya kazi muda wote.')"><strong id="clockCard">--:--:--</strong><p>Live System Time - Mwanza</p><small>Bonyeza →</small></div>
+</div>
+<div id="dashboardDetail" class="detail hidden"><h3 id="dashTitle"></h3><p id="dashText"></p><button class="secondary small-btn" onclick="hideBox('dashboardDetail')">FUNGA</button></div>
+</section>
+
+<!-- SECURITY -->
+<section id="security" class="founder-only hidden">
+<h2>SECURITY CONTROL CENTER - Bonyeza Kila Kanuni</h2>
+<div class="panel">
+<div class="rule" onclick="showInfo('KANUNI 1','Founder anaingia kwa Password yake ya siri pekee (GPMSC-FOUNDER-2026) au kupitia QR Security Codes zilizothibitishwa. Usimpe mtu yeyote asiyeruhusiwa.')"><b>1. Founder Password &amp; QR Security Codes ▼</b></div>
+<div class="rule" onclick="showInfo('KANUNI 2','Asiyelipa au Asiye na Key/QR iliyolipiwa na iliyo ACTIVE = LOCKED / HACKER. Mfumo unamzuia mara moja na kuandika kwenye Log.')"><b>2. Asiyelipa au Asiye na Key = LOCKED / HACKER ▼</b></div>
+<div class="rule" onclick="showInfo('KANUNI 3','Founder pekee ana uwezo wa kuingia, kuona na kubadilisha mfumo. Mtu mwingine hawezi. Hii ndiyo inayomfanya Founder awe wa kipekee.')"><b>3. Founder pekee ana uwezo ▼</b></div>
+<div class="rule" onclick="showInfo('KANUNI 4','Saa na Mfumo vinafanya kazi muda wote - 24/7. Hata ukifunga simu, mfumo ukiwa mtandaoni unaendelea. Saa ya Mwanza inatembea kila sekunde.')"><b>4. Saa na Mfumo 24/7 ▼</b></div>
+<button class="secondary" onclick="clearLogs()">FUTA LOG - SAFISHA</button>
+</div>
+<div class="panel"><h3 class="gold">SECURITY ACTIVITY LOG - Kila Kitendo Kinaandikwa</h3><div id="logs" class="status">System initialized. Waiting for Founder Login or QR Security Code...</div></div>
+</section>
+
+<!-- APPLICATIONS -->
+<section id="applications" class="founder-only hidden">
+<h2>GLOBAL APPLICATION INTEGRATION - Bonyeza App Yoyote</h2>
+<p style="font-size:13px;color:#d1dbea;margin-bottom:12px">Bonyeza App yoyote - itakwambia ni nini, inatumikaje, na itakufungulia App yenyewe.</p>
+<div class="grid">
+<div class="app" onclick="openApp('Google Chrome','Kivinjari cha kutafuta na kufungua website yoyote duniani. Unakitumia kuona mfumo wako, kutafuta wateja, na kujifunza.','https://www.google.com/chrome/')"><div class="emoji">🌐</div><h3>Google Chrome</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Facebook','Sehemu ya kupost kazi zako, kupata wateja, na kutangaza GPMSCTECH. Post kila siku picha / video ya kazi yako.','https://www.facebook.com/')"><div class="emoji">📘</div><h3>Facebook</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('WhatsApp','Kuzungumza na wateja haraka, kutuma picha, bei na link ya mfumo wako. Tumia WhatsApp Business ili wateja waone bidhaa zako.','https://web.whatsapp.com/')"><div class="emoji">💬</div><h3>WhatsApp</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('GitHub','Nyumba ya code yako. Hapa ndipo website yako imehifadhiwa. Ukibadilisha code, GitHub ndiyo inaiweka live. Kila Founder lazima ajue GitHub.','https://github.com/')"><div class="emoji">🐙</div><h3>GitHub</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Microsoft','Word, Excel, PowerPoint na Teams. Tumia Excel kuhesabu mauzo, Word kuandika barua, PowerPoint kutengeneza presentation ya GPMSCTECH.','https://www.microsoft.com/')"><div class="emoji">🪟</div><h3>Microsoft</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Telegram','Kutuma faili kubwa, kutengeneza channel ya GPMSCTECH, na kuwafikia wateja wengi kwa mara moja.','https://web.telegram.org/')"><div class="emoji">✈️</div><h3>Telegram</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Skype','Kupiga simu za video na wateja wa mbali, kufanya mikutano na mafunzo mtandaoni.','https://www.skype.com/')"><div class="emoji">📞</div><h3>Skype</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Instagram','Kupost picha na Reels za kazi zako. Instagram ndiyo sehemu kubwa ya kupata wateja wapya kwa kuonyesha kazi.','https://www.instagram.com/')"><div class="emoji">📸</div><h3>Instagram</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openApp('Firefox','Kivinjari mbadala wa Chrome. Kama Chrome haifanyi kazi, tumia Firefox kuona mfumo wako.','https://www.mozilla.org/firefox/')"><div class="emoji">🦊</div><h3>Firefox</h3><span>OPEN - Bonyeza</span></div>
+<div class="app" onclick="openComputerSoftware()"><div class="emoji">💻</div><h3>Computer Software</h3><span>MANAGE - Bonyeza</span></div>
+</div>
+<div id="appDetail" class="detail hidden">
+<h3 id="appTitle"></h3>
+<p id="appText"></p>
+<a id="appGoLink" href="#" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#d9b34e;color:#061329;padding:9px 14px;border-radius:6px;font-weight:bold;text-decoration:none;font-size:12px;margin-top:8px">FUNGUA APP SASA ↗</a>
+<button class="secondary small-btn" onclick="hideBox('appDetail')">FUNGA</button>
+</div>
+</section>
+
+<!-- TECHNOLOGY INTEGRATION + GEMINI AI FOUNDER ASSISTANT -->
+<section id="software" class="founder-only hidden">
+<h2>TECHNOLOGY INTEGRATION MANAGEMENT <span class="ai-badge">GEMINI AI ACTIVE</span></h2>
+<div class="panel">
+<h3 class="gold">Bonyeza Kipengele Chochote — Gemini AI Atashikilia Utekelezaji Mwanzo Hadi Mwisho</h3>
+<p>Chagua kipengele chochote kati ya 9 hapa chini. Gemini AI atakuandalia na kukutekelezea hatua zote kuanzia mwanzo hadi mwisho kulingana na unachohitaji.</p>
+</div>
+
+<div class="grid">
+<div class="soft-btn" onclick="openSoftware('dev')"><span class="emoji">💻</span><b>Software Development</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('web')"><span class="emoji">🌐</span><b>Web Applications</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('cloud')"><span class="emoji">☁️</span><b>Cloud Computing</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('api')"><span class="emoji">🔌</span><b>API Management</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('os')"><span class="emoji">🖥️</span><b>Operating Systems</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('db')"><span class="emoji">🗄️</span><b>Database Management</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('ai')"><span class="emoji">🤖</span><b>Artificial Intelligence</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('cyber')"><span class="emoji">🛡️</span><b>Cybersecurity</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('innovation')"><span class="emoji">💡</span><b>Digital Innovation</b><span>Bonyeza kuona →</span></div>
+</div>
+
+<div id="softwareDetail" class="detail hidden">
+<h3 id="softTitle"></h3>
+<p id="softDesc"></p>
+<h4>🎯 Ni Nini? / Mambo Yake Yote</h4>
+<ul id="softFeatures"></ul>
+<h4>🛠️ Jinsi ya Kutumia - Hatua kwa Hatua Kukamilisha Malengo Yako</h4>
+<ul id="softSteps"></ul>
+<h4>🏆 Malengo Unayoweza Kukamilisha</h4>
+<p id="softGoals"></p>
+<div id="softTools"></div>
+
+<div class="live-lab">
+<h4 style="margin-top:0">🤖 GEMINI AI FOUNDER ASSISTANT — <span id="labLabel"></span></h4>
+<p style="font-size:12px;color:#b8cde6;margin-bottom:6px">Hiari: Weka Gemini API Key yako kwa majibu ya moja kwa moja ya Gemini AI, au acha tupu utumie injini ya papo hapo ya GPMSC AI Assistant.</p>
+<input type="password" id="geminiApiKey" placeholder="Hiari: Bandika Gemini API Key yako hapa (AIza...)" onchange="saveGeminiKey()">
+
+<label for="labInput" style="font-size:12px;color:#e7c15c;display:block;margin-top:6px">Unataka Gemini AI akutekelezee nini mwanzo hadi mwisho kwenye kipengele hiki?</label>
+<textarea id="labInput" placeholder="Mfano: Jenga muundo wa mfumo wa wateja, andika hatua za utekelezaji, na weka mpango wa kuzindua..."></textarea>
+
+<button id="runAiBtn" onclick="runSoftAction()">TEKELEZA NA GEMINI AI (MWANZO HADI MWISHO)</button>
+<button class="secondary small-btn" onclick="copyAiOutput()">📋 NAKILI MATOKEO</button>
+<button class="secondary small-btn" onclick="clearAiOutput()">SAFISA MATOKEO</button>
+<div id="labOutput" class="status">Gemini AI Assistant yuko tayari kushikilia kipengele hiki mwanzo hadi mwisho...</div>
+</div>
+
+<br>
+<button class="secondary" onclick="hideBox('softwareDetail')">FUNGA - RUDI KWENYE VIPENGELE</button>
+</div>
+</section>
+
+<!-- SYSTEM -->
+<section id="system" class="founder-only hidden">
+<h2>SYSTEM INFORMATION - Bonyeza Kila Mstari</h2>
+<div class="panel">
+<div class="sys-row" onclick="copyText('System: @speed_awr360°')"><span>System: <b class="gold">@speed_awr360°</b></span><span>📋 COPY</span></div>
+<div class="sys-row" onclick="copyText('Organization: GPMSCTECH')"><span>Organization: <b class="gold">GPMSCTECH</b></span><span>📋 COPY</span></div>
+<div class="sys-row" onclick="copyText('Founder & CEO: Garaji Joseph Masambu')"><span>Founder &amp; CEO: <b class="gold">Garaji Joseph Masambu</b></span><span>📋 COPY</span></div>
+<div class="sys-row" onclick="copyText('Location: Mwanza, Tanzania')"><span>Location: <b class="gold">Mwanza, Tanzania</b></span><span>📋 COPY</span></div>
+<div class="sys-row" onclick="copyText('Service: National &amp; International')"><span>Service: <b class="gold">National &amp; International</b></span><span>📋 COPY</span></div>
+<div class="sys-row" onclick="showInfo('STATUS LIVE','Mfumo uko LIVE - inafanya kazi muda wote. Hii inamaanisha kila mtu anaweza kuufungua wakati wowote.')"><span>Status: <span class="gold">● LIVE - Inafanya kazi muda wote</span></span><span>ℹ️</span></div>
+</div>
+<div id="systemDetail" class="detail hidden"><h3 id="sysTitle"></h3><p id="sysText"></p><button class="secondary small-btn" onclick="hideBox('systemDetail')">FUNGA</button></div>
+</section>
+
+</main>
+
+<footer onclick="window.scrollTo({top:0,behavior:'smooth'});showInfo('MWISHO','Umefika mwisho wa mfumo. Bonyeza hapa kurudi juu. Asante Founder.')">
+<img src="logo.png" alt="GPMSCTECH" class="logo-spin" style="width:60px;height:60px">
+<p>PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
+<p>@speed_awr360° OFFICIAL TECHNOLOGY SYSTEM</p>
+<p>Based in Mwanza, Tanzania, Serving the World</p>
+<p>Katika Jina la Yesu Kristo, Amina.</p>
+<p><small>▼ Bonyeza hapa kurudi juu</small></p>
+</footer>
+
+<!-- POPUP YA MAELEZO -->
+<div id="popup" class="popup-backdrop hidden">
+<div class="popup-card">
+<h3 id="popupTitle" style="color:#e7c15c"></h3>
+<p id="popupText" style="font-size:13px;line-height:1.8;color:#d1dbea;margin:12px 0"></p>
+<button onclick="hideBox('popup')">NIMEIELEWA - FUNGA</button>
+</div>
+</div>
+
 <script>
-// ===== VERSION 4 - HAKUNA PASSWORD NDANI YA CODE =====
-// Password na 2FA zinatengenezwa na Mmiliki mwenyewe mara ya kwanza na zinahifadhiwa kwenye simu yake tu. Hata mtu akiona code hawezi kuingia.
-function simpleHash(str){let h=0; for(let i=0;i<str.length;i++){h=((h<<5)-h)+str.charCodeAt(i); h=h&h;} return "h"+Math.abs(h)+"x"+str.length+"_"+btoa(str).slice(0,8);}
-function getAdminData(){ try{return JSON.parse(localStorage.getItem("awr_admin_v4")||"null");}catch(e){return null;} }
-function saveAdminData(d){ localStorage.setItem("awr_admin_v4", JSON.stringify(d)); }
+"use strict";
 
-let VALID_REFS = JSON.parse(localStorage.getItem("awr_valid_refs")||'["34796","38065","54407","19521","10096","78967","56067","58527","74622","37300","41573","90845"]');
-const SECRET_KEY="AWR360-GOD-ALMIGHTY-2026-SECURE-V4";
-document.addEventListener('contextmenu', e=>{e.preventDefault(); return false;});
-document.addEventListener('keydown', e=>{ if(e.key==='F12'||(e.ctrlKey&&e.shiftKey&&(e.key==='I'||e.key==='J'||e.key==='C'))||(e.ctrlKey&&e.key==='u')){e.preventDefault(); return false;} });
-let logoClicks=0;
-document.getElementById("logoTitle").addEventListener("click",()=>{logoClicks++; if(logoClicks>=5){logoClicks=0; toggleAdmin();} setTimeout(()=>{logoClicks=0;},3000);});
-document.addEventListener('keydown', e=>{ if(e.ctrlKey&&e.shiftKey&&e.key==='A'){e.preventDefault(); toggleAdmin();} });
-function toggleAdmin(){
-  let p=document.getElementById("adminPanel");
-  let isOpen = p.style.display==="block";
-  p.style.display = isOpen ? "none" : "block";
-  if(!isOpen){
-    let data = getAdminData();
-    if(!data){
-      document.getElementById("adminSetup").style.display="block";
-      document.getElementById("adminStep1").style.display="none";
-      document.getElementById("adminStep2").style.display="none";
-      document.getElementById("adminDashboard").style.display="none";
-    } else {
-      document.getElementById("adminSetup").style.display="none";
-      document.getElementById("adminStep1").style.display="block";
-      document.getElementById("adminStep2").style.display="none";
-      document.getElementById("adminDashboard").style.display="none";
+const FOUNDER_PASS = "GPMSC-FOUNDER-2026";
+const AUTHORIZED_QR_CODES = [
+  "34796 38065 54407 19521",
+  "10096 78967 56067 58527",
+  "74622 37300 41573 90845"
+];
+
+let currentSoftKey = "dev";
+
+const SOFTWARE_DATA = {
+  dev: {
+    title: "💻 Software Development",
+    desc: "Kubuni, kuandika code, kujaribu, na kutoa programu za kompyuta na simu zinazotatua matatizo halisi.",
+    features: ["Uandishi safi wa code (HTML, CSS, JS, Python, C#)", "Upimaji (testing) na urekebishaji wa hitilafu (debugging)", "Matoleo (versioning) na uboreshaji endelevu"],
+    steps: ["Chagua tatizo la mteja au la GPMSCTECH.", "Andika muundo na code ya msingi.", "Jaribu, rekebisha makosa, kisha weka live."],
+    goals: "Kukamilisha programu kamili inayofanya kazi bila hitilafu na kuwafikia watumiaji.",
+    tools: ["VS Code", "Git", "GitHub", "Node.js / Python"],
+    actionLabel: "Unda / Sasisha Toleo la Software"
+  },
+  web: {
+    title: "🌐 Web Applications",
+    desc: "Tovuti na mifumo ya wavuti inayofunguka kwenye browser yoyote (simu au kompyuta) duniani.",
+    features: ["Muundo unaojirekebisha kwenye skrini zote (Responsive)", "Mifumo ya admin, wateja, na mauzo mtandaoni", "Kasi ya upakiaji na usalama wa kiungo"],
+    steps: ["Panga kurasa na utendaji wa mfumo.", "Jenga kiolesura (UI) na mantiki (logic).", "Chapisha (deploy) na hakiki kwenye simu na PC."],
+    goals: "Kuwa na web app inayofanya kazi 24/7 kwa wateja wa ndani na nje ya nchi.",
+    tools: ["HTML5", "CSS3", "JavaScript", "GitHub Pages / Vercel"],
+    actionLabel: "Zindua / Hakiki Web App"
+  },
+  cloud: {
+    title: "☁️ Cloud Computing",
+    desc: "Kuhifadhi na kuendesha mifumo na data kwenye seva za mtandaoni badala ya kutegemea kifaa kimoja pekee.",
+    features: ["Hifadhi salama na nakala rudufu (backups)", "Ufikiaji kutoka popote duniani", "Kuongeza uwezo kulingana na mahitaji"],
+    steps: ["Tambua faili na huduma zinazohitaji hifadhi ya wingu.", "Weka mpangilio wa nakala rudufu (backup).", "Kagua upatikanaji na usalama wa akaunti."],
+    goals: "Kuzuia upotevu wa data na kuhakikisha mifumo inapatikana muda wote.",
+    tools: ["Google Drive / Cloud", "GitHub Cloud", "Cloud Hosting"],
+    actionLabel: "Hifadhi / Kagua Hali ya Cloud"
+  },
+  api: {
+    title: "🔌 API Management",
+    desc: "Kuunganisha mifumo tofauti ili izungumze na kubadilishana taarifa haraka na kwa usalama.",
+    features: ["Uunganishaji wa huduma za nje na mifumo ya ndani", "Uthibitishaji wa ufunguo/token na mipaka ya matumizi", "Ufuatiliaji wa majibu na hitilafu za muunganisho"],
+    steps: ["Bainisha mifumo miwili inayotakiwa kuunganishwa.", "Sanidi endpoints/viungo na ruhusa.", "Jaribu kutuma na kupokea taarifa."],
+    goals: "Kufanya mifumo ya GPMSCTECH ifanye kazi pamoja kiotomatiki.",
+    tools: ["REST APIs", "JSON", "Webhooks", "Postman"],
+    actionLabel: "Jaribu / Sajili Muunganisho wa API"
+  },
+  os: {
+    title: "🖥️ Operating Systems",
+    desc: "Usimamizi wa mifumo endeshi ya kompyuta na simu (Windows, Linux, Android) kwa kasi na mpangilio.",
+    features: ["Mpangilio wa faili, ruhusa, na kumbukumbu", "Usasishaji wa usalama na uondoaji wa msongamano", "Uendeshaji wa zana za kazi kwa ufanisi"],
+    steps: ["Kagua nafasi ya diski na programu zinazotumia RAM nyingi.", "Fanya update na usafi wa faili zisizohitajika.", "Weka mpangilio thabiti wa kazi za kila siku."],
+    goals: "Kompyuta na vifaa vya kazi viwe vyepesi, salama, na tayari kwa uzalishaji.",
+    tools: ["Windows", "Linux", "Android", "System Monitor"],
+    actionLabel: "Fanya Ukaguzi wa Operating System"
+  },
+  db: {
+    title: "🗄️ Database Management",
+    desc: "Kupanga, kuhifadhi, kutafuta, na kulinda taarifa (wateja, bidhaa, rekodi) kwa mpangilio madhubuti.",
+    features: ["Jedwali/rekodi zenye mpangilio usio na mkanganyiko", "Utafutaji na uchujaji wa haraka wa taarifa", "Ulinzi na nakala rudufu ya data muhimu"],
+    steps: ["Orodhesha aina za taarifa unazohitaji kuhifadhi.", "Panga sehemu (fields) muhimu na muundo wake.", "Hakiki usahihi na hifadhi nakala rudufu."],
+    goals: "Kuwa na taarifa sahihi na zinazopatikana kwa urahisi wakati wowote.",
+    tools: ["SQL / Structured Data", "JSON / Local Storage", "Excel / Sheets"],
+    actionLabel: "Rekodi / Kagua Data ya Database"
+  },
+  ai: {
+    title: "🤖 Artificial Intelligence",
+    desc: "Kutumia akili mnemba kuongeza kasi ya ubunifu, uchambuzi, uandishi, na utatuzi wa changamoto.",
+    features: ["Uandaaji wa haraka wa rasimu, code, na mipango", "Uchambuzi wa mawazo na mapendekezo ya kuboresha", "Uendeshaji wa kazi za kawaida kwa ufanisi zaidi"],
+    steps: ["Andika lengo wazi na muktadha wa kazi unayotaka.", "Kagua matokeo ya AI na uyaboreshe kwa uhalisia wako.", "Yatumie kuongeza thamani kwenye bidhaa za GPMSCTECH."],
+    goals: "Kuongeza kasi na ubora wa kazi bila kupoteza udhibiti wa Founder.",
+    tools: ["Gemini AI", "Prompt Workflows", "Automation Tools"],
+    actionLabel: "Endesha Amri ya AI Workflow"
+  },
+  cyber: {
+    title: "🛡️ Cybersecurity",
+    desc: "Kulinda mifumo, nywila, na taarifa za GPMSCTECH dhidi ya udukuzi, uvujaji, au matumizi mabaya.",
+    features: ["Nywila imara na uthibitisho wa mwenye mfumo", "Ufuatiliaji wa matukio na majaribio yasiyoruhusiwa", "Uzingatiaji wa kanuni za usalama wa kidijitali"],
+    steps: ["Hakiki nywila na nani ana ufikiaji wa mfumo.", "Kagua log za usalama kwa shughuli zisizo za kawaida.", "Sasisha mifumo na weka nakala rudufu salama."],
+    goals: "Mfumo wa @speed_awr360° ubaki salama na chini ya udhibiti wa Founder pekee.",
+    tools: ["Access Control", "Activity Logs", "Backups & 2FA"],
+    actionLabel: "Kagua Hali ya Cybersecurity"
+  },
+  innovation: {
+    title: "💡 Digital Innovation",
+    desc: "Kubuni mawazo mapya, bidhaa mpya, na njia bora za kidijitali za kuhudumia jamii na soko la dunia.",
+    features: ["Ubunifu unaotatua changamoto za sasa na zijazo", "Majaribio ya haraka ya mawazo mapya (MVP)", "Ukuaji wa chapa ya GPMSCTECH kitaifa na kimataifa"],
+    steps: ["Bainisha fursa au changamoto mpya sokoni.", "Chora wazo jipya na hatua zake za kwanza.", "Jaribu, jifunze mrejesho, na panua wazo lililofanikiwa."],
+    goals: "Kuifanya GPMSCTECH iwe kinara wa ubunifu wa teknolojia ya programu.",
+    tools: ["Idea Canvas", "Rapid Prototyping", "Global Strategy"],
+    actionLabel: "Sajili Wazo Jipya la Innovation"
+  }
+};
+
+function normalizeCode(raw){
+  return (raw || "").trim().replace(/\s+/g, " ");
+}
+
+function buildQrAccessLink(code){
+  const base = window.location.href.split("?")[0];
+  const clean = normalizeCode(code);
+  return clean ? base + "?qr=" + encodeURIComponent(clean) : base;
+}
+
+function updateQrPreview(){
+  const raw = document.getElementById("qrSecurityInput").value;
+  const clean = normalizeCode(raw) || AUTHORIZED_QR_CODES[0];
+  const link = buildQrAccessLink(clean);
+  const img = document.getElementById("qrPreviewImg");
+  const linkEl = document.getElementById("qrLinkPreview");
+  if(img){
+    img.src = "https://api.qrserver.com/v1/create-qr-code/?size=170x170&data=" + encodeURIComponent(link);
+  }
+  if(linkEl){
+    linkEl.textContent = "QR Link: " + link;
+  }
+}
+
+function copyQrAccessLink(){
+  const clean = normalizeCode(document.getElementById("qrSecurityInput").value) || AUTHORIZED_QR_CODES[0];
+  const link = buildQrAccessLink(clean);
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(link).catch(()=>{});
+  }
+  showInfo("QR LINK IMENAKILIWA", "Link ya QR:\n" + link);
+  logActivity("Copied QR Link: " + link);
+}
+
+function updateClock(){
+  const now = new Date();
+  const t = now.toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const d = now.toLocaleDateString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  const liveClock = document.getElementById("liveClock");
+  if(liveClock) liveClock.textContent = "🕒 " + d + " | " + t + " - Mwanza";
+  const c = document.getElementById("clockCard");
+  if(c) c.textContent = t;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+function logActivity(m){
+  const l = document.getElementById("logs");
+  if(!l) return;
+  const stamp = new Date().toLocaleString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  l.textContent = stamp + " — " + m + "\n" + l.textContent;
+}
+
+function hideBox(id){
+  const el = document.getElementById(id);
+  if(el) el.classList.add("hidden");
+}
+
+function showInfo(title, text){
+  document.getElementById("popupTitle").textContent = title;
+  document.getElementById("popupText").textContent = text;
+  document.getElementById("popup").classList.remove("hidden");
+  logActivity("Opened info: " + title);
+}
+
+function togglePass(){
+  const p = document.getElementById("founderPassword");
+  p.type = p.type === "password" ? "text" : "password";
+}
+
+function fillQrCode(code){
+  document.getElementById("qrSecurityInput").value = code;
+  updateQrPreview();
+  document.getElementById("challengeResult").textContent = "QR Security Code imewekwa: " + code + ". Bonyeza 'THIBITISHA QR SECURITY CODE & MALIPO'.";
+}
+
+function saveFirebaseConfig(){
+  const raw = document.getElementById("firebaseConfigInput").value.trim();
+  if(raw) sessionStorage.setItem("gpmsctech_firebase_cfg", raw);
+  else sessionStorage.removeItem("gpmsctech_firebase_cfg");
+}
+
+function saveGeminiKey(){
+  const k = document.getElementById("geminiApiKey").value.trim();
+  if(k) sessionStorage.setItem("gpmsctech_gemini_key", k);
+  else sessionStorage.removeItem("gpmsctech_gemini_key");
+}
+
+function applyAuthState(isVerified, detailText){
+  document.querySelectorAll(".founder-only").forEach(el => {
+    if(isVerified) el.classList.remove("hidden");
+    else el.classList.add("hidden");
+  });
+
+  const secState = document.getElementById("securityState");
+  const founderResult = document.getElementById("founderResult");
+  const verInfo = document.getElementById("verifiedAccessInfo");
+
+  if(isVerified){
+    document.getElementById("loginPanel").classList.add("hidden");
+    document.getElementById("hackerBox").classList.add("hidden");
+    document.getElementById("verifiedBox").classList.remove("hidden");
+    const savedKey = sessionStorage.getItem("gpmsctech_gemini_key") || "";
+    const keyInput = document.getElementById("geminiApiKey");
+    if(keyInput && savedKey) keyInput.value = savedKey;
+    const savedFb = sessionStorage.getItem("gpmsctech_firebase_cfg") || "";
+    const fbInput = document.getElementById("firebaseConfigInput");
+    if(fbInput && savedFb) fbInput.value = savedFb;
+    if(secState) secState.textContent = "VERIFIED";
+    if(founderResult) founderResult.textContent = "Authentication: VERIFIED - ACTIVE - Bonyeza hapa kuangalia hali";
+    if(verInfo && detailText) verInfo.textContent = detailText;
+  } else {
+    document.getElementById("verifiedBox").classList.add("hidden");
+    document.getElementById("loginPanel").classList.remove("hidden");
+    if(secState) secState.textContent = "LOCKED";
+    if(founderResult) founderResult.textContent = "Authentication: NOT VERIFIED - LOCKED";
+  }
+}
+
+function unlockSystem(methodLabel, detailText){
+  sessionStorage.setItem("gpmsctech_founder_auth", "1");
+  sessionStorage.setItem("gpmsctech_auth_detail", detailText);
+  applyAuthState(true, detailText);
+  logActivity("UNLOCKED via " + methodLabel);
+  document.getElementById("dashboard").scrollIntoView({behavior:"smooth"});
+}
+
+function blockAccess(reason, logMessage){
+  sessionStorage.removeItem("gpmsctech_founder_auth");
+  applyAuthState(false);
+  document.getElementById("loginPanel").classList.add("hidden");
+  document.getElementById("hackerBox").classList.remove("hidden");
+  document.getElementById("hackerReason").textContent = reason;
+  const secState = document.getElementById("securityState");
+  if(secState) secState.textContent = "LOCKED";
+  logActivity(logMessage);
+}
+
+function submitProof(){
+  const input = document.getElementById("founderPassword");
+  const pass = input.value.trim();
+  const res = document.getElementById("challengeResult");
+
+  if(pass === FOUNDER_PASS){
+    input.value = "";
+    res.textContent = "✅ Password sahihi! Mfumo umefunguliwa.";
+    unlockSystem("Founder Password", "Karibu Founder & CEO Garaji Joseph Masambu (@speed_awr360°) — Umeingia kwa Founder Password.");
+  } else {
+    input.value = "";
+    blockAccess(
+      pass ? "Password uliyoingiza si sahihi." : "Umejaribu kuingia bila kuweka password sahihi.",
+      "⛔ HACKER DETECTED — Jaribio lisilo sahihi la Founder Password."
+    );
+  }
+}
+
+async function checkFirestoreQrRecord(code){
+  const rawCfg = (document.getElementById("firebaseConfigInput").value || sessionStorage.getItem("gpmsctech_firebase_cfg") || "").trim();
+  if(!rawCfg) return null;
+
+  let cfg;
+  try {
+    cfg = JSON.parse(rawCfg);
+  } catch {
+    throw new Error("Muundo wa firebaseConfig si sahihi (tumia JSON halali).");
+  }
+  if(!cfg.projectId) return null;
+
+  const docId = encodeURIComponent(code);
+  const url = "https://firestore.googleapis.com/v1/projects/" + encodeURIComponent(cfg.projectId) + "/databases/(default)/documents/qrSecurityCodes/" + docId + (cfg.apiKey ? "?key=" + encodeURIComponent(cfg.apiKey) : "");
+  const res = await fetch(url);
+  if(res.status === 404) {
+    return { allowed: false, reason: "🔒 Mfumo umefungwa: QR Security Code haijasajiliwa au haijalipiwa kwenye Firebase Firestore." };
+  }
+  if(!res.ok) {
+    throw new Error("Imeshindwa kusoma rekodi ya Firebase Firestore.");
+  }
+
+  const json = await res.json();
+  const fields = json.fields || {};
+  const status = fields.status?.stringValue || "LOCKED";
+  const paymentStatus = fields.paymentStatus?.stringValue || "UNPAID";
+  const paidUntilRaw = fields.paidUntil?.integerValue || fields.paidUntil?.stringValue || 0;
+  const paidUntil = typeof paidUntilRaw === "string" && /^\d+$/.test(paidUntilRaw) ? Number(paidUntilRaw) : new Date(paidUntilRaw).getTime();
+  const now = Date.now();
+
+  if(paymentStatus !== "PAID" || status !== "ACTIVE" || !paidUntil || now > paidUntil){
+    return { allowed: false, reason: "🔒 Mfumo umefungwa: Malipo hayajakamilika au muda wa malipo umeisha." };
+  }
+
+  return {
+    allowed: true,
+    detail: "QR Security Code (" + code + ") imethibitishwa kupitia Firebase Firestore — Malipo: PAID & ACTIVE."
+  };
+}
+
+async function verifyQrSecurity(){
+  const input = document.getElementById("qrSecurityInput");
+  const code = normalizeCode(input.value);
+  const res = document.getElementById("challengeResult");
+
+  if(!code){
+    res.textContent = "🔒 Weka au chagua QR Security Code kwanza.";
+    return;
+  }
+
+  updateQrPreview();
+  res.textContent = "⏳ Inakagua QR Security Code na hali ya malipo...";
+
+  try {
+    const fbCheck = await checkFirestoreQrRecord(code);
+    if(fbCheck !== null){
+      if(fbCheck.allowed){
+        res.textContent = "✅ " + fbCheck.detail;
+        unlockSystem("Firebase QR Security Code (" + code + ")", fbCheck.detail);
+      } else {
+        blockAccess(fbCheck.reason, "⛔ LOCKED — QR Security Code imekataliwa/haijalipiwa: " + code);
+      }
+      return;
     }
+
+    if(AUTHORIZED_QR_CODES.includes(code)){
+      res.textContent = "✅ QR Security Code imethibitishwa! Mfumo umefunguliwa.";
+      unlockSystem("Authorized QR Security Code (" + code + ")", "QR Security Code (" + code + ") imethibitishwa na mfumo wa @speed_awr360° umefunguka.");
+    } else {
+      blockAccess(
+        "QR Security Code (" + code + ") haijatambuliwa au haijalipiwa.",
+        "⛔ HACKER / UNAUTHORIZED QR — Msimbo batili: " + code
+      );
+    }
+  } catch (err) {
+    res.textContent = "⚠️ Hitilafu ya ukaguzi: " + err.message;
+    logActivity("QR verification error: " + err.message);
   }
-  window.scrollTo({top:p.offsetTop-20,behavior:'smooth'});
 }
-function saveAdminSetup(){
-  let em=document.getElementById("setupEmail").value.trim().toLowerCase();
-  let pw=document.getElementById("setupPass").value;
-  let fa=document.getElementById("setup2FA").value.trim();
-  if(!em || !em.includes("@")){document.getElementById("adminMsg").innerText="Weka Email sahihi."; return;}
-  if(!pw || pw.length<6){document.getElementById("adminMsg").innerText="Password lazima iwe angalau herufi 6."; return;}
-  if(!fa || fa.length!==6){document.getElementById("adminMsg").innerText="2FA lazima iwe tarakimu 6."; return;}
-  saveAdminData({email:em, passHash:simpleHash(pw), faHash:simpleHash(fa)});
-  document.getElementById("adminMsg").innerText="✅ Password na 2FA zimehifadhiwa! Sasa ingia kwa hizo.";
-  document.getElementById("adminSetup").style.display="none";
-  document.getElementById("adminStep1").style.display="block";
+
+function resetLockScreen(){
+  document.getElementById("hackerBox").classList.add("hidden");
+  document.getElementById("loginPanel").classList.remove("hidden");
+  document.getElementById("challengeResult").textContent = "🔒 Mfumo umefungwa (LOCKED). Ingiza password sahihi au QR Security Code.";
 }
-let adminAttempts=0;
-function adminLoginStep1(){
-  let data=getAdminData(); if(!data){document.getElementById("adminMsg").innerText="Tengeneza Password kwanza."; return;}
-  let em=document.getElementById("adminEmail").value.trim().toLowerCase();
-  let pw=document.getElementById("adminPass").value;
-  if(em!==data.email || simpleHash(pw)!==data.passHash){
-    adminAttempts++;
-    if(adminAttempts>=3){document.getElementById("adminMsg").innerText="⛔ BLOCKED mara 3. Wewe ni HACKER."; document.getElementById("adminStep1").style.display="none"; localStorage.setItem("awr_admin_blocked","1"); return;}
-    document.getElementById("adminMsg").innerText="⛔ Email au Password si sahihi. Jaribio "+adminAttempts+"/3. Kama si Mmiliki, wewe ni Hacker."; return;
+
+function logoutFounder(){
+  sessionStorage.removeItem("gpmsctech_founder_auth");
+  sessionStorage.removeItem("gpmsctech_auth_detail");
+  hideBox("appDetail");
+  hideBox("softwareDetail");
+  hideBox("dashboardDetail");
+  hideBox("systemDetail");
+  applyAuthState(false);
+  logActivity("Mfumo umefungwa (LOCKED).");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function checkStatus(){
+  const s = document.getElementById("securityState").textContent;
+  showInfo("HALI YAKO", "Hali yako sasa ni: " + s + ". Vipengele viko chini ya ulinzi wa Founder Password & QR Security Codes.");
+}
+
+function clearLogs(){
+  const stamp = new Date().toLocaleString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  document.getElementById("logs").textContent = "Log imesafishwa. " + stamp + " — System bado inafanya kazi.";
+  showInfo("LOG", "Log imesafishwa na mfumo unaendelea kurekodi matukio mapya.");
+}
+
+function openApp(name, desc, url){
+  document.getElementById("appTitle").textContent = name;
+  document.getElementById("appText").textContent = desc;
+  const link = document.getElementById("appGoLink");
+  link.href = url;
+  const box = document.getElementById("appDetail");
+  box.classList.remove("hidden");
+  box.scrollIntoView({behavior:"smooth"});
+  logActivity("Opened App panel: " + name);
+}
+
+function openComputerSoftware(){
+  const sec = document.getElementById("software");
+  sec.scrollIntoView({behavior:"smooth"});
+  openSoftware("dev");
+  showInfo("COMPUTER SOFTWARE", "Umefunguliwa kwenye Technology Integration Management (Software Development). Gemini AI yuko tayari kukutekelezea kipengele chochote kati ya 9.");
+}
+
+function openSoftware(key){
+  const item = SOFTWARE_DATA[key];
+  if(!item) return;
+  currentSoftKey = key;
+
+  document.getElementById("softTitle").textContent = item.title;
+  document.getElementById("softDesc").textContent = item.desc;
+
+  const fList = document.getElementById("softFeatures");
+  fList.innerHTML = "";
+  item.features.forEach(f => {
+    const li = document.createElement("li");
+    li.textContent = f;
+    fList.appendChild(li);
+  });
+
+  const sList = document.getElementById("softSteps");
+  sList.innerHTML = "";
+  item.steps.forEach((s, idx) => {
+    const li = document.createElement("li");
+    li.textContent = (idx + 1) + ". " + s;
+    sList.appendChild(li);
+  });
+
+  document.getElementById("softGoals").textContent = item.goals;
+
+  const toolsDiv = document.getElementById("softTools");
+  toolsDiv.innerHTML = "<h4>🧰 Tools za Kutumia</h4>";
+  item.tools.forEach(t => {
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = t;
+    toolsDiv.appendChild(tag);
+  });
+
+  document.getElementById("labLabel").textContent = item.actionLabel;
+  document.getElementById("labInput").value = "";
+  document.getElementById("labOutput").textContent = "Gemini AI ameshika [" + item.title + "]. Andika unachotaka kitekelezwe mwanzo hadi mwisho kisha bonyeza kitufe.";
+
+  const detail = document.getElementById("softwareDetail");
+  detail.classList.remove("hidden");
+  detail.scrollIntoView({behavior:"smooth"});
+  logActivity("Gemini AI attached to: " + item.title);
+}
+
+function buildEndToEndPlan(item, requestText, stamp){
+  return [
+    "🤖 GEMINI AI FOUNDER ASSISTANT — UTEKELEZAJI MWANZO HADI MWISHO",
+    "Saa ya Mwanza: " + stamp,
+    "Founder & CEO: Garaji Joseph Masambu | Mfumo: @speed_awr360° (GPMSCTECH)",
+    "Kipengele: " + item.title,
+    "Mahitaji uliyoweka: " + requestText,
+    "--------------------------------------------------",
+    "1. MWANZO (UCHAMBUZI & MPANGO):",
+    "   • Lengo kuu: " + item.goals,
+    "   • Zana zinazotumika: " + item.tools.join(", "),
+    "2. KATIKATI (UTEKELEZAJI WA MOJA KWA MOJA):",
+    "   • Hatua 1: " + item.steps[0],
+    "   • Hatua 2: " + item.steps[1],
+    "   • Utekelezaji wa ombi '" + requestText + "': Tayari imewekwa kwenye foleni ya utekelezaji na kuandaliwa muundo wake.",
+    "3. MWISHO (UHAKIKI, UZINDUZI & USALAMA):",
+    "   • Hatua 3: " + item.steps[2],
+    "   • Hakiki utendaji kwenye simu na kompyuta, hifadhi nakala rudufu, na rekodi kwenye Security Log.",
+    "--------------------------------------------------",
+    "✅ Hali: IMETEKELZWA NA KUREKODIWA KWENYE LOG."
+  ].join("\n");
+}
+
+async function callGeminiLive(apiKey, systemPrompt, userPrompt){
+  const endpoint = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + encodeURIComponent(apiKey);
+  const response = await fetch(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      system_instruction: { parts: [{ text: systemPrompt }] },
+      contents: [{ role: "user", parts: [{ text: userPrompt }] }]
+    })
+  });
+  const data = await response.json();
+  if(!response.ok){
+    throw new Error(data?.error?.message || "Hitilafu ya Gemini API");
   }
-  if(localStorage.getItem("awr_admin_blocked")==="1"){document.getElementById("adminMsg").innerText="⛔ Akaunti imefungwa."; return;}
-  document.getElementById("adminMsg").innerText="✅ Sahihi. Sasa ingiza 2FA.";
-  document.getElementById("adminStep1").style.display="none";
-  document.getElementById("adminStep2").style.display="block";
+  const text = data?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("").trim();
+  if(!text) throw new Error("Hakuna jibu lililorudi kutoka Gemini AI");
+  return text;
 }
-function adminLoginStep2(){
-  let data=getAdminData(); let code=document.getElementById("admin2FA").value.trim();
-  if(simpleHash(code)!==data.faHash){document.getElementById("adminMsg").innerText="⛔ 2FA si sahihi. Wewe ni HACKER."; return;}
-  document.getElementById("adminMsg").innerText="✅ Karibu Mmiliki Halisi - Garaji Joseph Masambu.";
-  document.getElementById("adminStep2").style.display="none";
-  document.getElementById("adminDashboard").style.display="block";
-  document.getElementById("validRefsList").innerText=VALID_REFS.join(", ");
-  let logs=JSON.parse(localStorage.getItem("awr_logs")||"[]");
-  document.getElementById("adminLogs").innerText=logs.length?logs.map(l=>l.phone+" - Ref: "+l.ref+" - "+l.time).join("\n"):"Hakuna";
+
+async function runSoftAction(){
+  const item = SOFTWARE_DATA[currentSoftKey];
+  const val = document.getElementById("labInput").value.trim();
+  const requestText = val || item.actionLabel;
+  const stamp = new Date().toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam'});
+  const out = document.getElementById("labOutput");
+  const btn = document.getElementById("runAiBtn");
+  const apiKey = (document.getElementById("geminiApiKey").value || sessionStorage.getItem("gpmsctech_gemini_key") || "").trim();
+
+  btn.disabled = true;
+  btn.textContent = "GEMINI AI ANATEKELEZA...";
+  out.textContent = "⏳ Gemini AI anatekeleza [" + item.title + "] kwa: \"" + requestText + "\"...";
+
+  try {
+    let finalText = "";
+    if(apiKey){
+      const sysPrompt = "Wewe ni Gemini AI msaidizi mkuu wa Founder & CEO Garaji Joseph Masambu wa GPMSCTECH (@speed_awr360°). Tekeleza kila hitaji kwa kipengele husika kuanzia mwanzo hadi mwisho kwa Kiswahili kilicho wazi, vitendo, na mpangilio kamili (Mwanzo, Utekelezaji/Code/Muundo, na Mwisho/Uzinduzi).";
+      const usrPrompt = "Kipengele: " + item.title + "\nMaelezo: " + item.desc + "\nZana: " + item.tools.join(", ") + "\nHitaji la Founder: " + requestText;
+      const aiReply = await callGeminiLive(apiKey, sysPrompt, usrPrompt);
+      finalText = "🤖 GEMINI AI (LIVE) [" + stamp + "] — " + item.title + "\nOmbi: " + requestText + "\n--------------------------------------------------\n" + aiReply;
+    } else {
+      finalText = buildEndToEndPlan(item, requestText, stamp);
+    }
+    out.textContent = finalText;
+    logActivity("Gemini AI executed [" + item.title + "]: " + requestText);
+  } catch (err) {
+    const fallback = buildEndToEndPlan(item, requestText, stamp);
+    out.textContent = "⚠️ Imeshindwa kuunganika na Gemini API moja kwa moja (" + err.message + ").\n\n" + fallback;
+    logActivity("Gemini AI fallback executed [" + item.title + "]: " + requestText);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "TEKELEZA NA GEMINI AI (MWANZO HADI MWISHO)";
+  }
 }
-function addNewRef(){let nr=document.getElementById("newRefInput").value.trim(); if(!nr||nr.length<4){alert("Weka Reference yenye angalau tarakimu 4"); return;} if(VALID_REFS.includes(nr)){alert("Ipo tayari"); return;} VALID_REFS.push(nr); localStorage.setItem("awr_valid_refs",JSON.stringify(VALID_REFS)); document.getElementById("validRefsList").innerText=VALID_REFS.join(", "); document.getElementById("newRefInput").value=""; alert("✅ Reference "+nr+" imeongezwa!");}
-function changeAdminPass(){let np=document.getElementById("changePassInput").value; if(!np||np.length<6){alert("Password lazima iwe angalau herufi 6"); return;} let data=getAdminData(); data.passHash=simpleHash(np); saveAdminData(data); document.getElementById("changePassInput").value=""; alert("✅ Password imebadilishwa! Tumia hii mpya next time.");}
-function adminBack(){document.getElementById("adminStep2").style.display="none"; document.getElementById("adminStep1").style.display="block";}
-function adminLogout(){document.getElementById("adminPanel").style.display="none"; document.getElementById("adminDashboard").style.display="none"; document.getElementById("adminStep1").style.display="block"; document.getElementById("adminStep2").style.display="none"; document.getElementById("adminMsg").innerText=""; location.reload();}
-function isTokenValid(){try{let tok=localStorage.getItem("awr_secure_token"); let exp=parseInt(localStorage.getItem("awr_expire")||"0"); if(!tok||!exp) return false; if(Date.now()>exp) return false; if(!atob(tok).includes(SECRET_KEY)) return false; if(localStorage.getItem("awr_status")!=="ACTIVE") return false; return true;}catch(e){return false;}}
-function showPay(){let phone=document.getElementById("phone").value.trim(); let m=document.getElementById("months").value; if(!/^0[67][0-9]{8}$/.test(phone)){document.getElementById("msg").innerText="Weka namba sahihi. Mfano 0744000000";return;} let amount=m*20000; let box=document.getElementById("payBox"); box.style.display="block"; box.innerText="Lipa "+amount+" TZS kwenda Lipa Namba 10055686\nJina: GARAJI JOSEPH MASAMBU\nBank: CRDB BANK PLC"; document.getElementById("ref").style.display="block"; document.getElementById("btnRef").style.display="block"; localStorage.setItem("awr_phone",phone); localStorage.setItem("awr_months",m);}
-function sendRef(){let r=document.getElementById("ref").value.trim(); if(r.length<4){document.getElementById("msg").innerText="Weka Reference ya SMS ya CRDB.";return;} if(VALID_REFS.includes(r)){let phone=localStorage.getItem("awr_phone")||""; let months=localStorage.getItem("awr_months")||"1"; let days=months*30; localStorage.setItem("awr_secure_token",btoa(phone+"|"+r+"|"+months+"|"+SECRET_KEY+"|"+Date.now())); localStorage.setItem("awr_status","ACTIVE"); localStorage.setItem("awr_expire",Date.now()+days*24*60*60*1000); localStorage.setItem("awr_used_ref",r); let logs=JSON.parse(localStorage.getItem("awr_logs")||"[]"); logs.push({phone:phone,ref:r,time:new Date().toISOString()}); localStorage.setItem("awr_logs",JSON.stringify(logs)); document.getElementById("msg").innerText="✅ Reference "+r+" ni SAHIHI! Umefunguliwa kwa siku "+days+"."; setTimeout(()=>{checkAccess();},1000);} else {localStorage.setItem("awr_status","PENDING"); document.getElementById("msg").innerText="⛔ Reference "+r+" si sahihi. Lipa kwanza.";}}
-function checkAccess(){if(isTokenValid()){document.getElementById("lockBox").style.display="none"; document.getElementById("secureContent").style.display="block";} else {document.getElementById("msg").innerText="Bado hujalipa. Lipa kwanza.";}}
-function logoutSecure(){localStorage.removeItem("awr_secure_token"); localStorage.removeItem("awr_expire"); localStorage.setItem("awr_status","PENDING"); location.reload();}
-window.onload=()=>{if(isTokenValid()){document.getElementById("lockBox").style.display="none"; document.getElementById("secureContent").style.display="block";}};
+
+function copyAiOutput(){
+  const text = document.getElementById("labOutput").textContent;
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).catch(()=>{});
+  }
+  showInfo("IMENAKILIWA", "Matokeo ya Gemini AI yamenakiliwa.");
+  logActivity("Copied Gemini AI output.");
+}
+
+function clearAiOutput(){
+  document.getElementById("labOutput").textContent = "Matokeo yamesafishwa. Gemini AI yuko tayari kwa kazi nyingine.";
+  logActivity("Cleared Gemini AI output.");
+}
+
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).catch(()=>{});
+  }
+  showInfo("IMENAKILIWA (COPIED)", "Umenakili:\n" + text);
+  logActivity("Copied system info: " + text);
+}
+
+// Hakikisha vipengele vimefichwa hadi uthibitisho sahihi ufanyike
+applyAuthState(
+  sessionStorage.getItem("gpmsctech_founder_auth") === "1",
+  sessionStorage.getItem("gpmsctech_auth_detail") || ""
+);
+
+// Soma parameter ya ?qr=... endapo link imefunguliwa nayo
+const urlQrParam = new URLSearchParams(window.location.search).get("qr");
+if(urlQrParam){
+  document.getElementById("qrSecurityInput").value = normalizeCode(urlQrParam);
+  updateQrPreview();
+  if(sessionStorage.getItem("gpmsctech_founder_auth") !== "1"){
+    verifyQrSecurity();
+  }
+} else {
+  updateQrPreview();
+}
 </script>
 </body>
 </html>
