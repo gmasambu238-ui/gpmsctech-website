@@ -25,9 +25,8 @@ h3{margin-bottom:12px}
 .card strong{display:block;color:#e7c15c;font-size:22px;margin:8px}
 .card p,.panel p{font-size:13px;line-height:1.8;color:#d1dbea}
 input{width:100%;padding:14px;margin:10px 0;background:#061329;border:1px solid #456487;border-radius:6px;color:white;text-align:center;font-size:16px}
-button{background:#d9b34e;color:#061329;border:0;padding:13px 16px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px 0;width:100%;font-size:16px}
+button{background:#d9b34e;color:#061329;border:0;padding:13px 16px;border-radius:6px;font-weight:bold;cursor:pointer;margin:5px 0;width:100%;font-size:15px}
 .secondary{background:#315477;color:white}
-.btn-red{background:#ff2222;color:white}
 .status{padding:12px;background:#061329;border-radius:6px;margin-top:12px;font-size:13px;line-height:1.7}
 .gold{color:#e7c15c}
 .app a{display:block;background:#d9b34e;color:#061329;text-decoration:none;padding:10px;border-radius:5px;font-size:12px;font-weight:bold;margin-top:12px}
@@ -38,14 +37,22 @@ footer{text-align:center;padding:25px;background:#102747;color:#e7c15c;margin-to
 .hacker-box{background:#2a0a0a!important;border:2px solid #ff2222!important;text-align:center}
 .hacker-box h2{color:#ff4444!important;font-size:26px}
 .verified-box{background:#0a2a0a!important;border:2px solid #22ff88!important;text-align:center}
+/* SOFTWARE INTERACTIVE */
+.soft-btn{background:#061329;border:1px solid #d9b34e;color:white;border-radius:9px;padding:16px;text-align:center;cursor:pointer}
+.soft-btn:hover{background:#1a3a5f}
+.soft-btn .emoji{font-size:28px;display:block;margin-bottom:8px}
+.soft-btn b{color:#e7c15c;font-size:14px}
+.soft-btn span{font-size:11px;color:#aaa;display:block;margin-top:5px}
+.soft-detail{background:#061329;border:2px solid #d9b34e;border-radius:10px;padding:18px;margin-top:14px}
+.soft-detail h3{color:#e7c15c;font-size:18px}
+.soft-detail h4{color:#fff;margin:14px 0 6px;font-size:14px}
+.soft-detail p,.soft-detail li{font-size:13px;line-height:1.8;color:#d1dbea}
+.soft-detail ul{padding-left:18px}
+.soft-detail .tag{display:inline-block;background:#d9b34e;color:#061329;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin:4px 4px 0 0}
 </style>
 </head>
 <body>
-<div class="praise-bar">
-PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY,<br>
-JESUS CHRIST GOD ALMIGHTY,<br>
-AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
-</div>
+<div class="praise-bar">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY,<br>JESUS CHRIST GOD ALMIGHTY,<br>AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</div>
 <header>
 <img src="logo.png" alt="GPMSCTECH Logo" class="logo-spin">
 <h1>@speed_awr360°</h1>
@@ -54,12 +61,7 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 <div class="live-clock" id="liveClock">🕒 Inapakia saa...</div>
 </header>
 <nav>
-<a href="#dashboard">Dashboard</a>
-<a href="#founder">Founder</a>
-<a href="#security">Security</a>
-<a href="#applications">Applications</a>
-<a href="#software">Software</a>
-<a href="#system">System</a>
+<a href="#dashboard">Dashboard</a><a href="#founder">Founder</a><a href="#security">Security</a><a href="#applications">Applications</a><a href="#software">Software</a><a href="#system">System</a>
 </nav>
 <main>
 <section id="dashboard">
@@ -74,8 +76,6 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 
 <section id="founder">
 <h2>FOUNDER AUTHENTICATION CENTER</h2>
-
-<!-- HAPA NDIPO PASSWORD IMECHUKUA NAFASI YA 5/0 -->
 <div class="panel" id="loginPanel">
 <h3 class="gold">FOUNDER LOGIN - PASSWORD PEKEE</h3>
 <p>Ingiza Founder Password yako ili uingie. Founder pekee anaijua.</p>
@@ -83,40 +83,15 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 <button onclick="submitProof()">THIBITISHA - INGIA KAMA FOUNDER</button>
 <div id="challengeResult" class="status">Subiri... Founder pekee anaweza kuingia.</div>
 </div>
-
-<div id="hackerBox" class="panel hacker-box hidden">
-<h2>⛔ HACKER DETECTED</h2>
-<p id="hackerReason" style="font-size:15px;color:#fff">Umezuiliwa.</p>
-<p style="color:#aaa">Mfumo wa @speed_awr360° umekuzuia.</p>
-<button class="secondary" onclick="location.reload()">JARIBU TENA</button>
-</div>
-
-<div id="verifiedBox" class="panel verified-box hidden">
-<h2 style="color:#22ff88">✅ FOUNDER VERIFIED</h2>
-<p style="color:#fff;font-size:15px">Karibu Founder @speed_awr360°</p>
-<p style="color:#aaa">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p>
-</div>
-
-<div class="panel">
-<h3 class="gold">OFFICIAL FOUNDER VERIFICATION</h3>
-<p>Hakiki inafanya kazi muda wote.</p>
-<div id="founderResult" class="status">Founder authentication: NOT VERIFIED - LOCKED</div>
-</div>
+<div id="hackerBox" class="panel hacker-box hidden"><h2>⛔ HACKER DETECTED</h2><p id="hackerReason">Umezuiliwa.</p><button class="secondary" onclick="location.reload()">JARIBU TENA</button></div>
+<div id="verifiedBox" class="panel verified-box hidden"><h2 style="color:#22ff88">✅ FOUNDER VERIFIED</h2><p>Karibu Founder @speed_awr360°</p><p style="color:#aaa">PRAISE AND GLORY TO GOD THE FATHER ALMIGHTY, JESUS CHRIST GOD ALMIGHTY, AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.</p></div>
+<div class="panel"><h3 class="gold">OFFICIAL FOUNDER VERIFICATION</h3><div id="founderResult" class="status">Founder authentication: NOT VERIFIED - LOCKED</div></div>
 </section>
 
 <section id="security">
 <h2>SECURITY CONTROL CENTER</h2>
-<div class="panel">
-<h3>Security Rules - Kanuni ya Founder</h3>
-<p>1. Founder anaingia kwa Password yake ya siri pekee.</p>
-<p>2. Asiyejua Password = HACKER, azuiliwe.</p>
-<p>3. Founder pekee ana uwezo wa kuingia.</p>
-<p>4. Saa na Mfumo vinafanya kazi muda wote.</p>
-</div>
-<div class="panel">
-<h3 class="gold">SECURITY ACTIVITY LOG</h3>
-<div id="logs" class="status">System initialized. Waiting for Founder Login...</div>
-</div>
+<div class="panel"><h3>Security Rules - Kanuni ya Founder</h3><p>1. Founder anaingia kwa Password yake ya siri pekee.</p><p>2. Asiyejua Password = HACKER, azuiliwe.</p><p>3. Founder pekee ana uwezo wa kuingia.</p><p>4. Saa na Mfumo vinafanya kazi muda wote.</p></div>
+<div class="panel"><h3 class="gold">SECURITY ACTIVITY LOG</h3><div id="logs" class="status">System initialized. Waiting for Founder Login...</div></div>
 </section>
 
 <section id="applications">
@@ -138,8 +113,33 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 <section id="software">
 <h2>GLOBAL SOFTWARE MANAGEMENT</h2>
 <div class="panel">
-<h3>Technology Integration Center</h3>
-<p>Software Development • Web Applications • Cloud Computing • API Management • Computer Operating Systems • Database Management • Artificial Intelligence • Cybersecurity • Digital Innovation</p>
+<h3 class="gold">Technology Integration Center - Bonyeza Kipengele Chochote</h3>
+<p>Bonyeza kipengele chochote hapa chini ili uone mambo yake yote, jinsi ya kutumia, na hatua za kukamilisha malengo yako.</p>
+</div>
+<div class="grid">
+<div class="soft-btn" onclick="openSoftware('dev')"><span class="emoji">💻</span><b>Software Development</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('web')"><span class="emoji">🌐</span><b>Web Applications</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('cloud')"><span class="emoji">☁️</span><b>Cloud Computing</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('api')"><span class="emoji">🔌</span><b>API Management</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('os')"><span class="emoji">🖥️</span><b>Operating Systems</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('db')"><span class="emoji">🗄️</span><b>Database Management</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('ai')"><span class="emoji">🤖</span><b>Artificial Intelligence</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('cyber')"><span class="emoji">🛡️</span><b>Cybersecurity</b><span>Bonyeza kuona →</span></div>
+<div class="soft-btn" onclick="openSoftware('innovation')"><span class="emoji">💡</span><b>Digital Innovation</b><span>Bonyeza kuona →</span></div>
+</div>
+
+<div id="softwareDetail" class="soft-detail hidden">
+<h3 id="softTitle">Chagua kipengele</h3>
+<p id="softDesc"></p>
+<h4>🎯 Ni Nini? / Mambo Yake Yote</h4>
+<ul id="softFeatures"></ul>
+<h4>🛠️ Jinsi ya Kutumia - Hatua kwa Hatua Kukamilisha Malengo Yako</h4>
+<ul id="softSteps"></ul>
+<h4>🏆 Malengo Unayoweza Kukamilisha</h4>
+<p id="softGoals"></p>
+<div id="softTools"></div>
+<br>
+<button class="secondary" onclick="closeSoftware()">FUNGA - RUDI KWENYE VIPENGELE</button>
 </div>
 </section>
 
@@ -165,54 +165,42 @@ AND THE HOLY SPIRIT GOD ALMIGHTY, AMEN.
 <script>
 "use strict";
 function updateClock(){
-  const now = new Date();
-  const timeStr = now.toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',hour:'2-digit',minute:'2-digit',second:'2-digit'});
-  const dateStr = now.toLocaleDateString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',weekday:'long',year:'numeric',month:'long',day:'numeric'});
-  document.getElementById("liveClock").textContent = "🕒 " + dateStr + " | " + timeStr + " - Mwanza";
-  const card = document.getElementById("clockCard");
-  if(card) card.textContent = timeStr;
+  const now=new Date();
+  const timeStr=now.toLocaleTimeString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const dateStr=now.toLocaleDateString('sw-TZ',{timeZone:'Africa/Dar_es_Salaam',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  document.getElementById("liveClock").textContent="🕒 "+dateStr+" | "+timeStr+" - Mwanza";
+  const card=document.getElementById("clockCard"); if(card) card.textContent=timeStr;
 }
-setInterval(updateClock,1000);
-updateClock();
-function logActivity(msg){
-  const logs = document.getElementById("logs");
-  logs.textContent = new Date().toLocaleString() + " — " + msg + "\n" + logs.textContent;
+setInterval(updateClock,1000); updateClock();
+function logActivity(msg){const logs=document.getElementById("logs"); logs.textContent=new Date().toLocaleString()+" — "+msg+"\n"+logs.textContent;}
+function showHacker(reason){document.getElementById("loginPanel").classList.add("hidden");document.getElementById("hackerBox").classList.remove("hidden");document.getElementById("verifiedBox").classList.add("hidden");document.getElementById("hackerReason").textContent=reason;document.getElementById("securityState").textContent="LOCKED - HACKER";logActivity("HACKER BLOCKED: "+reason);}
+function showVerified(){document.getElementById("loginPanel").classList.add("hidden");document.getElementById("hackerBox").classList.add("hidden");document.getElementById("verifiedBox").classList.remove("hidden");document.getElementById("securityState").textContent="VERIFIED";document.getElementById("founderResult").textContent="✅ FOUNDER VERIFIED. Karibu @speed_awr360°";logActivity("Founder verified.");}
+function submitProof(){const proof=document.getElementById("founderPassword").value.trim();const result=document.getElementById("challengeResult");const founderResult=document.getElementById("founderResult");if(!proof){result.textContent="ACCESS DENIED: Weka Founder Password.";return;}result.textContent="Inahakikiwa...";founderResult.textContent="Verifying...";const FOUNDER_PROOF="GPMSC-FOUNDER-2026";if(proof===FOUNDER_PROOF){result.textContent="✅ FOUNDER VERIFIED.";showVerified();}else{showHacker("Password si sahihi. Kwa kanuni ya Founder, wewe ni HACKER.");founderResult.textContent="NOT VERIFIED: Password imeshindwa.";}}
+
+const SOFTWARE_DATA={
+dev:{title:"💻 Software Development",desc:"Kutengeneza programu za kompyuta na simu zinazotatua matatizo ya watu na biashara.",features:["Kutengeneza Website na App za simu","Frontend: HTML, CSS, JavaScript","Backend: Node.js, Python, PHP","Kutengeneza mfumo wa biashara, shule, hospitali","Kupima (Testing) na kurekebisha makosa"],steps:["1. Andika tatizo unalotaka kutatua - mfano mfumo wa mauzo","2. Chora muundo wa ukurasa (design)","3. Andika code - anza na ukurasa mmoja","4. Jaribu kwenye simu / kompyuta yako","5. Weka kwenye GitHub na u-publish"],goals:"Unaweza kutengeneza mfumo wako wa GPMSCTECH, app ya biashara, na kuuza huduma kwa wateja.",tools:["VS Code","GitHub","HTML / CSS / JS","Python"]},
+web:{title:"🌐 Web Applications",desc:"Programu zinazofanya kazi kwenye mtandao (browser) bila ku-install.",features:["Website za biashara na portfolio","Mifumo ya online: duka, shule, booking","Dashboard za admin kama huu","Ushirikiano na simu na kompyuta zote"],steps:["1. Chagua lengo: duka, blog, mfumo","2. Tengeneza ukurasa mkuu na kurasa nyingine","3. Weka login na database kama inahitajika","4. Weka kwenye GitHub Pages ili iwe live","5. Tangaza link kwa wateja"],goals:"Kila mtu duniani anaweza kuingia kwenye mfumo wako kupitia link bila ku-install chochote.",tools:["GitHub Pages","Netlify","Chrome","HTML / JS"]},
+cloud:{title:"☁️ Cloud Computing",desc:"Kuhifadhi na kuendesha mifumo yako mtandaoni badala ya kompyuta moja.",features:["Kuhifadhi faili na data salama mtandaoni","Mfumo unafanya kazi 24/7 hata ukizima simu","Kuweza kuongezeka wateja wakiwa wengi","Backup automatiki - data haipotei"],steps:["1. Fungua akaunti ya cloud - GitHub, Google Cloud, Netlify","2. Weka website / mfumo wako huko","3. Weka domain yako kama gpmsctech.com","4. Washa backup na usalama","5. Fuatilia matumizi kila siku"],goals:"Mfumo wako unapatikana muda wote, duniani kote, bila kompyuta kufunguliwa.",tools:["GitHub Pages","Google Cloud","Netlify","Google Drive"]},
+api:{title:"🔌 API Management",desc:"Kuuunganisha mifumo tofauti ili zizungumze - mfano mfumo wako na WhatsApp, M-Pesa, Google.",features:["Kuuunganisha M-Pesa / Tigo Pesa na mfumo","Kutuma SMS / WhatsApp automatiki","Kupata taarifa za hali ya hewa, sarafu","Kutoa API yako kwa wengine kuitumia"],steps:["1. Chagua unachotaka kuunganisha - mfano M-Pesa","2. Chukua API Key kutoka kwa mtoa huduma","3. Andika code ya kutuma / kupokea data","4. Jaribu kwa pesa kidogo / test mode","5. Weka live na ufuatilie"],goals:"Biashara yako inakuwa automatiki - malipo, ujumbe na taarifa zinaenda zenyewe.",tools:["M-Pesa API","WhatsApp API","REST API","JSON"]},
+os:{title:"🖥️ Computer Operating Systems",desc:"Mifumo mikuu inayoendesha kompyuta na simu - Windows, Android, Linux.",features:["Windows, Linux, Android, macOS","Ku-install na ku-update programu","Kusimamia watumiaji, faili na usalama","Kurekebisha kompyuta zilizoharibika"],steps:["1. Jua mfumo unayotumia - Windows / Android","2. Jifunze ku-install programu salama","3. Weka antivirus na update kila wiki","4. Hifadhi faili muhimu kwenye cloud","5. Fanya matengenezo kila mwezi"],goals:"Kompyuta na simu zako zinafanya kazi haraka, salama, na haziharibiki ovyo.",tools:["Windows","Android","Linux","Antivirus"]},
+db:{title:"🗄️ Database Management",desc:"Sehemu ya kuhifadhi taarifa zote za wateja, mauzo, wanafunzi - kwa mpangilio.",features:["Kuhifadhi majina, namba, mauzo","Kutafuta taarifa kwa sekunde","Ripoti: mauzo ya leo, wiki, mwezi","Backup na kulinda data za wateja"],steps:["1. Andika orodha ya taarifa unazohitaji kuhifadhi","2. Tengeneza jedwali - mfano Wateja, Mauzo","3. Weka fomu ya kuingiza taarifa","4. Jaribu kutafuta na kutoa ripoti","5. Weka backup kila siku"],goals:"Unaona biashara yako yote kwa namba - nani amenunua, kiasi gani, lini.",tools:["Google Sheets","MySQL","Firebase","Excel"]},
+ai:{title:"🤖 Artificial Intelligence",desc:"Kutumia akili bandia kukusaidia kuandika, kutafsiri, kuchambua na kujibu wateja haraka.",features:["Kuandika maandishi, post, barua","Kujibu wateja automatiki (Chatbot)","Kuchambua data na kutoa ushauri","Kutengeneza picha na video"],steps:["1. Chagua kazi unayotaka AI ikusaidie - mfano kujibu wateja","2. Andika maelekezo mazuri (prompt)","3. Hakiki jibu la AI kabla hujalituma","4. Weka AI kwenye mfumo wako / WhatsApp","5. Boresha kila siku kutokana na majibu"],goals:"Unafanya kazi ya watu 5 peke yako - haraka, kwa gharama ndogo.",tools:["Meta AI","ChatGPT","Gemini","Canva AI"]},
+cyber:{title:"🛡️ Cybersecurity",desc:"Kulinda mfumo, password na data zako dhidi ya hacker na wizi.",features:["Password kali na 2FA","Kuzuia hacker wasiingie kwenye mfumo","Kulinda data za wateja","Kujua na kuripoti mashambulizi"],steps:["1. Badilisha password zote kuwa ndefu na za kipekee","2. Washa 2FA kwenye Gmail, GitHub, Facebook","3. Usibonyeze link zisizojulikana","4. Sasisha programu zako kila wakati","5. Fanya backup na angalia log kila wiki"],goals:"Mfumo wako na pesa zako zinakuwa salama - hacker hawawezi kuingia kirahisi.",tools:["2FA","Antivirus","Password Manager","GitHub Security"]},
+innovation:{title:"💡 Digital Innovation",desc:"Kutengeneza mawazo mapya yanayobadilisha jinsi watu wanavyofanya mambo - kuwa wa kwanza.",features:["Mawazo mapya ya biashara mtandaoni","Kubadilisha kazi za mkono kuwa za kidijitali","Kutengeneza bidhaa mpya za GPMSCTECH","Kupanua wateja kutoka Mwanza hadi dunia"],steps:["1. Tafuta tatizo watu wanalalamika nalo kila siku","2. Andika suluhisho lako la kidijitali kwa sentensi 3","3. Tengeneza sampuli ndogo (prototype)","4. Waonyeshe watu 5 wapime na wakupe maoni","5. Boresha na uzindue rasmi"],goals:"GPMSCTECH inakuwa brand kubwa - inayotatua matatizo ya kweli kwa watu wengi.",tools:["Canva","Figma","Meta AI","GitHub"]}
+};
+function openSoftware(key){
+  const d=SOFTWARE_DATA[key]; if(!d) return;
+  document.getElementById("softTitle").textContent=d.title;
+  document.getElementById("softDesc").textContent=d.desc;
+  document.getElementById("softFeatures").innerHTML=d.features.map(f=>"<li>"+f+"</li>").join("");
+  document.getElementById("softSteps").innerHTML=d.steps.map(s=>"<li>"+s+"</li>").join("");
+  document.getElementById("softGoals").textContent=d.goals;
+  document.getElementById("softTools").innerHTML=d.tools.map(t=>"<span class='tag'>"+t+"</span>").join("");
+  const box=document.getElementById("softwareDetail"); box.classList.remove("hidden");
+  box.scrollIntoView({behavior:"smooth"});
+  logActivity("Opened Software: "+d.title);
 }
-function showHacker(reason){
-  document.getElementById("loginPanel").classList.add("hidden");
-  document.getElementById("hackerBox").classList.remove("hidden");
-  document.getElementById("verifiedBox").classList.add("hidden");
-  document.getElementById("hackerReason").textContent = reason;
-  document.getElementById("securityState").textContent = "LOCKED - HACKER";
-  logActivity("HACKER BLOCKED: " + reason);
-}
-function showVerified(){
-  document.getElementById("loginPanel").classList.add("hidden");
-  document.getElementById("hackerBox").classList.add("hidden");
-  document.getElementById("verifiedBox").classList.remove("hidden");
-  document.getElementById("securityState").textContent = "VERIFIED";
-  document.getElementById("founderResult").textContent = "✅ FOUNDER VERIFIED. Karibu @speed_awr360°";
-  logActivity("Founder verified.");
-}
-function submitProof(){
-  const proof = document.getElementById("founderPassword").value.trim();
-  const result = document.getElementById("challengeResult");
-  const founderResult = document.getElementById("founderResult");
-  if(!proof){
-    result.textContent = "ACCESS DENIED: Weka Founder Password.";
-    return;
-  }
-  result.textContent = "Inahakikiwa...";
-  founderResult.textContent = "Verifying...";
-  const FOUNDER_PROOF = "GPMSC-FOUNDER-2026";
-  if(proof === FOUNDER_PROOF){
-    result.textContent = "✅ FOUNDER VERIFIED.";
-    showVerified();
-  }else{
-    showHacker("Password si sahihi. Kwa kanuni ya Founder, wewe ni HACKER.");
-    founderResult.textContent = "NOT VERIFIED: Password imeshindwa.";
-  }
-}
+function closeSoftware(){document.getElementById("softwareDetail").classList.add("hidden");}
 </script>
 </body>
 </html>
